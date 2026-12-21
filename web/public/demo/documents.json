@@ -1,0 +1,23 @@
+{
+  "documents": [
+    {
+      "source": "the_origins_and_outbreak_of_world_war_ii.md",
+      "source_type": "inline",
+      "source_id": "sample-ww2",
+      "chunks": 34
+    },
+    {
+      "source": "tourism_in_europe.md",
+      "source_type": "inline",
+      "source_id": "sample-europe-tourism",
+      "chunks": 25
+    },
+    {
+      "source": "marvel_cinematic_universe_phases.md",
+      "source_type": "inline",
+      "source_id": "sample-mcu-phases",
+      "chunks": 30
+    }
+  ],
+  "total_chunks": 89
+}

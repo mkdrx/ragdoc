@@ -1,0 +1,178 @@
+[
+  {
+    "id": "q1",
+    "category": "factual",
+    "question": "Why must we split documents into smaller chunks before embedding them in RAG?",
+    "expected_source": "notes.md",
+    "expected_keywords": [
+      "context window",
+      "limit",
+      "embed"
+    ]
+  },
+  {
+    "id": "q2",
+    "category": "factual",
+    "question": "What does RLHF use instead of having human labelers write brand-new answers from scratch?",
+    "expected_source": "notes.md",
+    "expected_keywords": [
+      "comparison",
+      "human feedback",
+      "eas"
+    ]
+  },
+  {
+    "id": "q3",
+    "category": "multi_part",
+    "question": "How do Multi-Query and Query Decomposition differ in how they transform a question?",
+    "expected_source": "notes.md",
+    "expected_keywords": [
+      "perspectives",
+      "rewrit",
+      "sub-question"
+    ]
+  },
+  {
+    "id": "q4",
+    "category": "multi_part",
+    "question": "In HyDE, what does the LLM generate first, and why are the retrieved real documents used instead of that generated passage for the final answer?",
+    "expected_source": "notes.md",
+    "expected_keywords": [
+      "hypothetical",
+      "embed",
+      "hallucinat"
+    ]
+  },
+  {
+    "id": "q5",
+    "category": "conceptual",
+    "question": "How does Stage 2 fine-tuning change the training dataset and goal compared to Stage 1 pre-training?",
+    "expected_source": "notes.md",
+    "expected_keywords": [
+      "fewer",
+      "quality",
+      "assistant"
+    ]
+  },
+  {
+    "id": "q6",
+    "category": "factual",
+    "question": "What did Article 231 of the Treaty of Versailles require Germany to accept?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "sole responsibility",
+      "war guilt",
+      "world war i"
+    ]
+  },
+  {
+    "id": "q7",
+    "category": "factual",
+    "question": "What was the secret protocol of the Molotov-Ribbentrop Pact?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "spheres of influence",
+      "eastern europe",
+      "poland"
+    ]
+  },
+  {
+    "id": "q8",
+    "category": "multi_part",
+    "question": "How did the Great Depression affect resource-poor nations like Germany, Italy, and Japan?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "trade",
+      "raw materials",
+      "autarky"
+    ]
+  },
+  {
+    "id": "q9",
+    "category": "multi_part",
+    "question": "What happened at the Munich Conference in September 1938, and how did Hitler break it six months later?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "sudetenland",
+      "czechoslovakia",
+      "invad"
+    ]
+  },
+  {
+    "id": "q10",
+    "category": "conceptual",
+    "question": "Why did Britain and France initially pursue a policy of appeasement toward Nazi Germany?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "war",
+      "rearm",
+      "versailles"
+    ]
+  },
+  {
+    "id": "q11",
+    "category": "factual",
+    "question": "How long can visa-exempt travelers stay in the Schengen Area?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "90 days",
+      "180-day",
+      "visa"
+    ]
+  },
+  {
+    "id": "q12",
+    "category": "factual",
+    "question": "What fee did Venice introduce for day-trippers, and when?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "access fee",
+      "2024",
+      "€5"
+    ]
+  },
+  {
+    "id": "q13",
+    "category": "multi_part",
+    "question": "Which measures have Barcelona and Amsterdam taken against overtourism?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "tourist apartments",
+      "tourist tax",
+      "cruise"
+    ]
+  },
+  {
+    "id": "q14",
+    "category": "factual",
+    "question": "Which film started the Marvel Cinematic Universe, and who starred in it?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "iron man",
+      "2008",
+      "robert downey"
+    ]
+  },
+  {
+    "id": "q15",
+    "category": "multi_part",
+    "question": "Why did Marvel replace Avengers: The Kang Dynasty with Avengers: Doomsday, and who plays the new villain?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "jonathan majors",
+      "doctor doom",
+      "downey"
+    ]
+  },
+  {
+    "id": "q16",
+    "category": "conceptual",
+    "question": "How does the Infinity Saga differ from the Multiverse Saga?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "infinity stones",
+      "thanos",
+      "multiverse"
+    ]
+  }
+]

@@ -1,0 +1,2329 @@
+{
+  "recorded_at": "2026-12-21T21:49:07+00:00",
+  "top_k": 3,
+  "candidate_k": 6,
+  "questions": [
+    {
+      "id": "q6",
+      "question": "What did Article 231 of the Treaty of Versailles require Germany to accept?",
+      "category": "factual",
+      "source": "the_origins_and_outbreak_of_world_war_ii.md",
+      "responses": {
+        "vector": {
+          "answer": "Article 231 of the Treaty of Versailles required Germany to accept sole responsibility for causing World War I.",
+          "sources": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:3",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:3",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "for causing World War I, a stipulation deeply resented by the German populace across the political spectrum.\n* **Reparations:** Germany was required to pay massive financial reparations (initially set at 132 billion gold marks), crippling its post-war economy and contributing to hyperinflation in 1923.",
+              "vector_score": 0.7101,
+              "vector_rank": 1,
+              "score": 0.7101,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7101,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:2",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:2",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "than establishing a lasting peace, the treaty fostered deep resentment across Europe, particularly in Germany and Italy.\n\n### Punitive Measures Against Germany\nThe Allied powers—principally France, the United Kingdom, and the United States—imposed harsh conditions on the newly formed German Weimar Republic:\n* **The \"War Guilt\" Clause (Article 231):** Germany was forced to accept sole responsibility for causing World War I, a stipulation deeply resented by the German populace across the political spectrum.",
+              "vector_score": 0.6823,
+              "vector_rank": 2,
+              "score": 0.6823,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.6823,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:4",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:4",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "(initially set at 132 billion gold marks), crippling its post-war economy and contributing to hyperinflation in 1923.\n* **Territorial Losses:** Germany lost approximately 13% of its European territory and all of its overseas colonies. Key losses included Alsace-Lorraine (returned to France), the Saar Basin (placed under League of Nations administration), and the **Polish Corridor**, which separated East Prussia from the rest of Germany to give Poland access to the Baltic Sea.",
+              "vector_score": 0.6359,
+              "vector_rank": 3,
+              "score": 0.6359,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.6359,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:3",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:3",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "for causing World War I, a stipulation deeply resented by the German populace across the political spectrum.\n* **Reparations:** Germany was required to pay massive financial reparations (initially set at 132 billion gold marks), crippling its post-war economy and contributing to hyperinflation in 1923.",
+              "vector_score": 0.7101,
+              "vector_rank": 1,
+              "score": 0.7101
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:2",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:2",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "than establishing a lasting peace, the treaty fostered deep resentment across Europe, particularly in Germany and Italy.\n\n### Punitive Measures Against Germany\nThe Allied powers—principally France, the United Kingdom, and the United States—imposed harsh conditions on the newly formed German Weimar Republic:\n* **The \"War Guilt\" Clause (Article 231):** Germany was forced to accept sole responsibility for causing World War I, a stipulation deeply resented by the German populace across the political spectrum.",
+              "vector_score": 0.6823,
+              "vector_rank": 2,
+              "score": 0.6823
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:4",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:4",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "(initially set at 132 billion gold marks), crippling its post-war economy and contributing to hyperinflation in 1923.\n* **Territorial Losses:** Germany lost approximately 13% of its European territory and all of its overseas colonies. Key losses included Alsace-Lorraine (returned to France), the Saar Basin (placed under League of Nations administration), and the **Polish Corridor**, which separated East Prussia from the rest of Germany to give Poland access to the Baltic Sea.",
+              "vector_score": 0.6359,
+              "vector_rank": 3,
+              "score": 0.6359
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:5",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:5",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "the **Polish Corridor**, which separated East Prussia from the rest of Germany to give Poland access to the Baltic Sea.\n* **Military Restrictions:** The German military (Reichswehr) was capped at 100,000 men, conscription was banned, the Rhineland was demilitarized, and Germany was forbidden from possessing an air force, tanks, or submarines.",
+              "vector_score": 0.6063,
+              "vector_rank": 4,
+              "score": 0.6063
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:6",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:6",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "banned, the Rhineland was demilitarized, and Germany was forbidden from possessing an air force, tanks, or submarines.\n\n### The \"Mutilated Victory\" in Italy\nAlthough Italy fought on the side of the victorious Allies, Italian nationalists felt betrayed by the Treaty of Versailles. Prime Minister Vittorio Orlando failed to secure all the territories promised to Italy in the secret Treaty of London (1915), particularly along the Dalmatian coast. Poet and nationalist Gabriele D'Annunzio coined the term *vittoria mutilata* (\"mutilated victory\"), which Benito Mussolini exploited to fuel the rise of",
+              "vector_score": 0.5891,
+              "vector_rank": 5,
+              "score": 0.5891
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:1",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:1",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "and the rise of aggressive totalitarian ideologies.\n\n---\n\n## 1. The Legacy of World War I and the Treaty of Versailles\n\nThe primary long-term catalyst for World War II was the geopolitical settlement of World War I, codified in the **Treaty of Versailles** (signed June 28, 1919). Rather than establishing a lasting peace, the treaty fostered deep resentment across Europe, particularly in Germany and Italy.",
+              "vector_score": 0.5858,
+              "vector_rank": 6,
+              "score": 0.5858
+            }
+          ],
+          "rerank_enabled": false,
+          "timings_ms": {
+            "embed": 405.8,
+            "retrieve": 35.32,
+            "rerank": 0.0,
+            "generate": 4439.84
+          }
+        },
+        "rerank": {
+          "answer": "Article 231 required Germany to accept sole responsibility for causing World War I.",
+          "sources": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:2",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:2",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "than establishing a lasting peace, the treaty fostered deep resentment across Europe, particularly in Germany and Italy.\n\n### Punitive Measures Against Germany\nThe Allied powers—principally France, the United Kingdom, and the United States—imposed harsh conditions on the newly formed German Weimar Republic:\n* **The \"War Guilt\" Clause (Article 231):** Germany was forced to accept sole responsibility for causing World War I, a stipulation deeply resented by the German populace across the political spectrum.",
+              "vector_score": 0.6822,
+              "vector_rank": 2,
+              "score": 0.6617,
+              "lexical_overlap": 0.6,
+              "rerank_score": 0.6617,
+              "rerank_rank": 1,
+              "rank_delta": 1
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:3",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:3",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "for causing World War I, a stipulation deeply resented by the German populace across the political spectrum.\n* **Reparations:** Germany was required to pay massive financial reparations (initially set at 132 billion gold marks), crippling its post-war economy and contributing to hyperinflation in 1923.",
+              "vector_score": 0.7094,
+              "vector_rank": 1,
+              "score": 0.5821,
+              "lexical_overlap": 0.2,
+              "rerank_score": 0.5821,
+              "rerank_rank": 2,
+              "rank_delta": -1
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:6",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:6",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "banned, the Rhineland was demilitarized, and Germany was forbidden from possessing an air force, tanks, or submarines.\n\n### The \"Mutilated Victory\" in Italy\nAlthough Italy fought on the side of the victorious Allies, Italian nationalists felt betrayed by the Treaty of Versailles. Prime Minister Vittorio Orlando failed to secure all the territories promised to Italy in the secret Treaty of London (1915), particularly along the Dalmatian coast. Poet and nationalist Gabriele D'Annunzio coined the term *vittoria mutilata* (\"mutilated victory\"), which Benito Mussolini exploited to fuel the rise of",
+              "vector_score": 0.589,
+              "vector_rank": 5,
+              "score": 0.5417,
+              "lexical_overlap": 0.4,
+              "rerank_score": 0.5417,
+              "rerank_rank": 3,
+              "rank_delta": 2
+            }
+          ],
+          "candidates": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:3",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:3",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "for causing World War I, a stipulation deeply resented by the German populace across the political spectrum.\n* **Reparations:** Germany was required to pay massive financial reparations (initially set at 132 billion gold marks), crippling its post-war economy and contributing to hyperinflation in 1923.",
+              "vector_score": 0.7094,
+              "vector_rank": 1,
+              "score": 0.7094
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:2",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:2",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "than establishing a lasting peace, the treaty fostered deep resentment across Europe, particularly in Germany and Italy.\n\n### Punitive Measures Against Germany\nThe Allied powers—principally France, the United Kingdom, and the United States—imposed harsh conditions on the newly formed German Weimar Republic:\n* **The \"War Guilt\" Clause (Article 231):** Germany was forced to accept sole responsibility for causing World War I, a stipulation deeply resented by the German populace across the political spectrum.",
+              "vector_score": 0.6822,
+              "vector_rank": 2,
+              "score": 0.6822
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:4",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:4",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "(initially set at 132 billion gold marks), crippling its post-war economy and contributing to hyperinflation in 1923.\n* **Territorial Losses:** Germany lost approximately 13% of its European territory and all of its overseas colonies. Key losses included Alsace-Lorraine (returned to France), the Saar Basin (placed under League of Nations administration), and the **Polish Corridor**, which separated East Prussia from the rest of Germany to give Poland access to the Baltic Sea.",
+              "vector_score": 0.6352,
+              "vector_rank": 3,
+              "score": 0.6352
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:5",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:5",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "the **Polish Corridor**, which separated East Prussia from the rest of Germany to give Poland access to the Baltic Sea.\n* **Military Restrictions:** The German military (Reichswehr) was capped at 100,000 men, conscription was banned, the Rhineland was demilitarized, and Germany was forbidden from possessing an air force, tanks, or submarines.",
+              "vector_score": 0.6054,
+              "vector_rank": 4,
+              "score": 0.6054
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:6",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:6",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "banned, the Rhineland was demilitarized, and Germany was forbidden from possessing an air force, tanks, or submarines.\n\n### The \"Mutilated Victory\" in Italy\nAlthough Italy fought on the side of the victorious Allies, Italian nationalists felt betrayed by the Treaty of Versailles. Prime Minister Vittorio Orlando failed to secure all the territories promised to Italy in the secret Treaty of London (1915), particularly along the Dalmatian coast. Poet and nationalist Gabriele D'Annunzio coined the term *vittoria mutilata* (\"mutilated victory\"), which Benito Mussolini exploited to fuel the rise of",
+              "vector_score": 0.589,
+              "vector_rank": 5,
+              "score": 0.589
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:1",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:1",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "and the rise of aggressive totalitarian ideologies.\n\n---\n\n## 1. The Legacy of World War I and the Treaty of Versailles\n\nThe primary long-term catalyst for World War II was the geopolitical settlement of World War I, codified in the **Treaty of Versailles** (signed June 28, 1919). Rather than establishing a lasting peace, the treaty fostered deep resentment across Europe, particularly in Germany and Italy.",
+              "vector_score": 0.5862,
+              "vector_rank": 6,
+              "score": 0.5862
+            }
+          ],
+          "rerank_enabled": true,
+          "timings_ms": {
+            "embed": 336.63,
+            "retrieve": 48.51,
+            "rerank": 0.17,
+            "generate": 5680.68
+          }
+        }
+      }
+    },
+    {
+      "id": "q9",
+      "question": "What happened at the Munich Conference in September 1938, and how did Hitler break it six months later?",
+      "category": "multi_part",
+      "source": "the_origins_and_outbreak_of_world_war_ii.md",
+      "responses": {
+        "vector": {
+          "answer": "At the Munich Conference in September 1938, British Prime Minister Neville Chamberlain, French Premier Édouard Daladier, and Mussolini agreed to cede the Sudetenland (a border region of Czechoslovakia) to Germany without Czechoslovak representation. \n\nSix months later, in March 1939, Hitler broke the agreement by invading and occupying the remainder of the Czech lands (Bohemia and Moravia) and establishing a puppet state in Slovakia.",
+          "sources": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "to Germany without Czechoslovak representation. Chamberlain famously declared the agreement secured \"peace for our time.\"\n5. **Occupation of Czechoslovakia (March 1939):** Just six months later, Hitler broke the Munich Agreement, invading and occupying the remainder of the Czech lands (Bohemia and Moravia) and establishing a puppet state in Slovakia. This proved Hitler's ambitions were not limited to uniting ethnic Germans, officially ending the policy of appeasement.\n\n---\n\n## 6. The Immediate Trigger: The Invasion of Poland",
+              "vector_score": 0.7693,
+              "vector_rank": 1,
+              "score": 0.7693,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7693,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:27",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:27",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "1938):** Germany annexed Austria, uniting the two German-speaking nations in direct violation of the Versailles Treaty.\n4. **The Sudetenland Crisis and the Munich Agreement (September 1938):** Hitler demanded the annexation of the Sudetenland, a border region of Czechoslovakia inhabited by roughly three million ethnic Germans. At the **Munich Conference**, British Prime Minister Neville Chamberlain, French Premier Édouard Daladier, and Mussolini agreed to cede the Sudetenland to Germany without Czechoslovak representation. Chamberlain famously declared the agreement secured \"peace for our",
+              "vector_score": 0.7674,
+              "vector_rank": 2,
+              "score": 0.7674,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7674,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:29",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:29",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "ethnic Germans, officially ending the policy of appeasement.\n\n---\n\n## 6. The Immediate Trigger: The Invasion of Poland\n\nFollowing the destruction of Czechoslovakia, Hitler turned his attention to Poland, demanding the return of the Free City of Danzig and extraterritorial transit routes across the Polish Corridor. Recognizing that Poland was next, Britain and France issued a formal guarantee to defend Polish independence on March 31, 1939.",
+              "vector_score": 0.6996,
+              "vector_rank": 3,
+              "score": 0.6996,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.6996,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "to Germany without Czechoslovak representation. Chamberlain famously declared the agreement secured \"peace for our time.\"\n5. **Occupation of Czechoslovakia (March 1939):** Just six months later, Hitler broke the Munich Agreement, invading and occupying the remainder of the Czech lands (Bohemia and Moravia) and establishing a puppet state in Slovakia. This proved Hitler's ambitions were not limited to uniting ethnic Germans, officially ending the policy of appeasement.\n\n---\n\n## 6. The Immediate Trigger: The Invasion of Poland",
+              "vector_score": 0.7693,
+              "vector_rank": 1,
+              "score": 0.7693
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:27",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:27",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "1938):** Germany annexed Austria, uniting the two German-speaking nations in direct violation of the Versailles Treaty.\n4. **The Sudetenland Crisis and the Munich Agreement (September 1938):** Hitler demanded the annexation of the Sudetenland, a border region of Czechoslovakia inhabited by roughly three million ethnic Germans. At the **Munich Conference**, British Prime Minister Neville Chamberlain, French Premier Édouard Daladier, and Mussolini agreed to cede the Sudetenland to Germany without Czechoslovak representation. Chamberlain famously declared the agreement secured \"peace for our",
+              "vector_score": 0.7674,
+              "vector_rank": 2,
+              "score": 0.7674
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:29",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:29",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "ethnic Germans, officially ending the policy of appeasement.\n\n---\n\n## 6. The Immediate Trigger: The Invasion of Poland\n\nFollowing the destruction of Czechoslovakia, Hitler turned his attention to Poland, demanding the return of the Free City of Danzig and extraterritorial transit routes across the Polish Corridor. Recognizing that Poland was next, Britain and France issued a formal guarantee to defend Polish independence on March 31, 1939.",
+              "vector_score": 0.6996,
+              "vector_rank": 3,
+              "score": 0.6996
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:32",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:32",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "and the Soviet Union, while the USSR was given a free hand in Finland, Estonia, Latvia, and Bessarabia (Romania).\n\n### September 1–3, 1939\nWith his eastern flank secured by the Soviet pact, Hitler launched a massive invasion of Poland on **September 1, 1939**, utilizing *Blitzkrieg* (\"lightning war\") tactics—combining fast-moving armored divisions with overwhelming air support.",
+              "vector_score": 0.6839,
+              "vector_rank": 4,
+              "score": 0.6839
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:30",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:30",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "that Poland was next, Britain and France issued a formal guarantee to defend Polish independence on March 31, 1939.\n\n### The Molotov-Ribbentrop Pact (August 23, 1939)\nTo avoid fighting a two-front war against both the Western Allies and the Soviet Union, Hitler stunned the world by signing a non-aggression pact with his ideological archenemy, Soviet leader Joseph Stalin. \n* **Public Terms:** Germany and the USSR pledged not to attack each other for ten years.",
+              "vector_score": 0.674,
+              "vector_rank": 5,
+              "score": 0.674
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:26",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:26",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "troops into the demilitarized Rhineland. France and Britain issued diplomatic protests but took no military action.\n2. **Formation of the Axis (1936–1937):** Germany and Italy formed the Rome-Berlin Axis (1936), and Germany and Japan signed the Anti-Comintern Pact (1936), which Italy joined in 1937.\n3. **The Anschluss (March 1938):** Germany annexed Austria, uniting the two German-speaking nations in direct violation of the Versailles Treaty.",
+              "vector_score": 0.6505,
+              "vector_rank": 6,
+              "score": 0.6505
+            }
+          ],
+          "rerank_enabled": false,
+          "timings_ms": {
+            "embed": 351.47,
+            "retrieve": 37.37,
+            "rerank": 0.01,
+            "generate": 688.68
+          }
+        },
+        "rerank": {
+          "answer": "At the Munich Conference in September 1938, British Prime Minister Neville Chamberlain, French Premier Édouard Daladier, and Mussolini agreed to cede the Sudetenland to Germany without Czechoslovak representation. Six months later, in March 1939, Hitler broke the agreement by invading and occupying the remainder of the Czech lands (Bohemia and Moravia) and establishing a puppet state in Slovakia.",
+          "sources": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "to Germany without Czechoslovak representation. Chamberlain famously declared the agreement secured \"peace for our time.\"\n5. **Occupation of Czechoslovakia (March 1939):** Just six months later, Hitler broke the Munich Agreement, invading and occupying the remainder of the Czech lands (Bohemia and Moravia) and establishing a puppet state in Slovakia. This proved Hitler's ambitions were not limited to uniting ethnic Germans, officially ending the policy of appeasement.\n\n---\n\n## 6. The Immediate Trigger: The Invasion of Poland",
+              "vector_score": 0.7693,
+              "vector_rank": 1,
+              "score": 0.6936,
+              "lexical_overlap": 0.4667,
+              "rerank_score": 0.6936,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:27",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:27",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "1938):** Germany annexed Austria, uniting the two German-speaking nations in direct violation of the Versailles Treaty.\n4. **The Sudetenland Crisis and the Munich Agreement (September 1938):** Hitler demanded the annexation of the Sudetenland, a border region of Czechoslovakia inhabited by roughly three million ethnic Germans. At the **Munich Conference**, British Prime Minister Neville Chamberlain, French Premier Édouard Daladier, and Mussolini agreed to cede the Sudetenland to Germany without Czechoslovak representation. Chamberlain famously declared the agreement secured \"peace for our",
+              "vector_score": 0.7674,
+              "vector_rank": 2,
+              "score": 0.6922,
+              "lexical_overlap": 0.4667,
+              "rerank_score": 0.6922,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:32",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:32",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "and the Soviet Union, while the USSR was given a free hand in Finland, Estonia, Latvia, and Bessarabia (Romania).\n\n### September 1–3, 1939\nWith his eastern flank secured by the Soviet pact, Hitler launched a massive invasion of Poland on **September 1, 1939**, utilizing *Blitzkrieg* (\"lightning war\") tactics—combining fast-moving armored divisions with overwhelming air support.",
+              "vector_score": 0.6839,
+              "vector_rank": 4,
+              "score": 0.5796,
+              "lexical_overlap": 0.2667,
+              "rerank_score": 0.5796,
+              "rerank_rank": 3,
+              "rank_delta": 1
+            }
+          ],
+          "candidates": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "to Germany without Czechoslovak representation. Chamberlain famously declared the agreement secured \"peace for our time.\"\n5. **Occupation of Czechoslovakia (March 1939):** Just six months later, Hitler broke the Munich Agreement, invading and occupying the remainder of the Czech lands (Bohemia and Moravia) and establishing a puppet state in Slovakia. This proved Hitler's ambitions were not limited to uniting ethnic Germans, officially ending the policy of appeasement.\n\n---\n\n## 6. The Immediate Trigger: The Invasion of Poland",
+              "vector_score": 0.7693,
+              "vector_rank": 1,
+              "score": 0.7693
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:27",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:27",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "1938):** Germany annexed Austria, uniting the two German-speaking nations in direct violation of the Versailles Treaty.\n4. **The Sudetenland Crisis and the Munich Agreement (September 1938):** Hitler demanded the annexation of the Sudetenland, a border region of Czechoslovakia inhabited by roughly three million ethnic Germans. At the **Munich Conference**, British Prime Minister Neville Chamberlain, French Premier Édouard Daladier, and Mussolini agreed to cede the Sudetenland to Germany without Czechoslovak representation. Chamberlain famously declared the agreement secured \"peace for our",
+              "vector_score": 0.7674,
+              "vector_rank": 2,
+              "score": 0.7674
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:29",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:29",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "ethnic Germans, officially ending the policy of appeasement.\n\n---\n\n## 6. The Immediate Trigger: The Invasion of Poland\n\nFollowing the destruction of Czechoslovakia, Hitler turned his attention to Poland, demanding the return of the Free City of Danzig and extraterritorial transit routes across the Polish Corridor. Recognizing that Poland was next, Britain and France issued a formal guarantee to defend Polish independence on March 31, 1939.",
+              "vector_score": 0.6996,
+              "vector_rank": 3,
+              "score": 0.6996
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:32",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:32",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "and the Soviet Union, while the USSR was given a free hand in Finland, Estonia, Latvia, and Bessarabia (Romania).\n\n### September 1–3, 1939\nWith his eastern flank secured by the Soviet pact, Hitler launched a massive invasion of Poland on **September 1, 1939**, utilizing *Blitzkrieg* (\"lightning war\") tactics—combining fast-moving armored divisions with overwhelming air support.",
+              "vector_score": 0.6839,
+              "vector_rank": 4,
+              "score": 0.6839
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:30",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:30",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "that Poland was next, Britain and France issued a formal guarantee to defend Polish independence on March 31, 1939.\n\n### The Molotov-Ribbentrop Pact (August 23, 1939)\nTo avoid fighting a two-front war against both the Western Allies and the Soviet Union, Hitler stunned the world by signing a non-aggression pact with his ideological archenemy, Soviet leader Joseph Stalin. \n* **Public Terms:** Germany and the USSR pledged not to attack each other for ten years.",
+              "vector_score": 0.674,
+              "vector_rank": 5,
+              "score": 0.674
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:26",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:26",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "troops into the demilitarized Rhineland. France and Britain issued diplomatic protests but took no military action.\n2. **Formation of the Axis (1936–1937):** Germany and Italy formed the Rome-Berlin Axis (1936), and Germany and Japan signed the Anti-Comintern Pact (1936), which Italy joined in 1937.\n3. **The Anschluss (March 1938):** Germany annexed Austria, uniting the two German-speaking nations in direct violation of the Versailles Treaty.",
+              "vector_score": 0.6505,
+              "vector_rank": 6,
+              "score": 0.6505
+            }
+          ],
+          "rerank_enabled": true,
+          "timings_ms": {
+            "embed": 298.98,
+            "retrieve": 39.78,
+            "rerank": 0.16,
+            "generate": 4865.25
+          }
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "question": "Why did Britain and France initially pursue a policy of appeasement toward Nazi Germany?",
+      "category": "conceptual",
+      "source": "the_origins_and_outbreak_of_world_war_ii.md",
+      "responses": {
+        "vector": {
+          "answer": "Britain and France pursued a policy of appeasement to avoid another catastrophic war, driven by the following motivations:\n* **War Weariness:** Memories of horrific World War I trench warfare left the British and French publics deeply pacifist.\n* **Military Unpreparedness:** Both nations needed time to rearm and modernize their militaries.\n* **Guilt over Versailles:** Many British leaders believed the Treaty of Versailles was overly harsh and that some of Hitler's demands were legitimate.\n* **Fear of Communism:** Some Western conservatives viewed Nazi Germany as a useful bulwark against the spread of Soviet communism.",
+          "sources": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:24",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:24",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "deeply pacifist.\n* **Military Unpreparedness:** Both nations needed time to rearm and modernize their militaries.\n* **Guilt over Versailles:** Many British leaders believed the Treaty of Versailles had been overly harsh and that some of Hitler's demands (such as uniting German-speaking peoples) were legitimate.\n* **Fear of Communism:** Some Western conservatives viewed Nazi Germany as a useful bulwark against the spread of Soviet communism.\n\n---\n\n## 5. Escalation in Europe (1936–1939)",
+              "vector_score": 0.7564,
+              "vector_rank": 1,
+              "score": 0.7564,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7564,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:23",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:23",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "by atrocities such as the Nanjing Massacre. Many historians consider this the true beginning of World War II in Asia.\n\n### The Policy of Appeasement\nFaced with German rearmament, Britain and France adopted a policy of **appeasement**—making diplomatic and territorial concessions to Hitler in hopes of avoiding another catastrophic war. Key motivations included:\n* **War Weariness:** Memories of the horrific trench warfare of World War I made the British and French publics deeply pacifist.\n* **Military Unpreparedness:** Both nations needed time to rearm and modernize their militaries.",
+              "vector_score": 0.7195,
+              "vector_rank": 2,
+              "score": 0.7195,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7195,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:25",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:25",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "Nazi Germany as a useful bulwark against the spread of Soviet communism.\n\n---\n\n## 5. Escalation in Europe (1936–1939)\n\nEmboldened by Western inaction, Hitler systematically dismantled the Treaty of Versailles and expanded German borders:\n\n1. **Remilitarization of the Rhineland (March 1936):** Hitler ordered German troops into the demilitarized Rhineland. France and Britain issued diplomatic protests but took no military action.",
+              "vector_score": 0.6846,
+              "vector_rank": 3,
+              "score": 0.6846,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.6846,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:24",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:24",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "deeply pacifist.\n* **Military Unpreparedness:** Both nations needed time to rearm and modernize their militaries.\n* **Guilt over Versailles:** Many British leaders believed the Treaty of Versailles had been overly harsh and that some of Hitler's demands (such as uniting German-speaking peoples) were legitimate.\n* **Fear of Communism:** Some Western conservatives viewed Nazi Germany as a useful bulwark against the spread of Soviet communism.\n\n---\n\n## 5. Escalation in Europe (1936–1939)",
+              "vector_score": 0.7564,
+              "vector_rank": 1,
+              "score": 0.7564
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:23",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:23",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "by atrocities such as the Nanjing Massacre. Many historians consider this the true beginning of World War II in Asia.\n\n### The Policy of Appeasement\nFaced with German rearmament, Britain and France adopted a policy of **appeasement**—making diplomatic and territorial concessions to Hitler in hopes of avoiding another catastrophic war. Key motivations included:\n* **War Weariness:** Memories of the horrific trench warfare of World War I made the British and French publics deeply pacifist.\n* **Military Unpreparedness:** Both nations needed time to rearm and modernize their militaries.",
+              "vector_score": 0.7195,
+              "vector_rank": 2,
+              "score": 0.7195
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:25",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:25",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "Nazi Germany as a useful bulwark against the spread of Soviet communism.\n\n---\n\n## 5. Escalation in Europe (1936–1939)\n\nEmboldened by Western inaction, Hitler systematically dismantled the Treaty of Versailles and expanded German borders:\n\n1. **Remilitarization of the Rhineland (March 1936):** Hitler ordered German troops into the demilitarized Rhineland. France and Britain issued diplomatic protests but took no military action.",
+              "vector_score": 0.6846,
+              "vector_rank": 3,
+              "score": 0.6846
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:29",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:29",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "ethnic Germans, officially ending the policy of appeasement.\n\n---\n\n## 6. The Immediate Trigger: The Invasion of Poland\n\nFollowing the destruction of Czechoslovakia, Hitler turned his attention to Poland, demanding the return of the Free City of Danzig and extraterritorial transit routes across the Polish Corridor. Recognizing that Poland was next, Britain and France issued a formal guarantee to defend Polish independence on March 31, 1939.",
+              "vector_score": 0.6665,
+              "vector_rank": 4,
+              "score": 0.6665
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "to Germany without Czechoslovak representation. Chamberlain famously declared the agreement secured \"peace for our time.\"\n5. **Occupation of Czechoslovakia (March 1939):** Just six months later, Hitler broke the Munich Agreement, invading and occupying the remainder of the Czech lands (Bohemia and Moravia) and establishing a puppet state in Slovakia. This proved Hitler's ambitions were not limited to uniting ethnic Germans, officially ending the policy of appeasement.\n\n---\n\n## 6. The Immediate Trigger: The Invasion of Poland",
+              "vector_score": 0.6657,
+              "vector_rank": 5,
+              "score": 0.6657
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:30",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:30",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "that Poland was next, Britain and France issued a formal guarantee to defend Polish independence on March 31, 1939.\n\n### The Molotov-Ribbentrop Pact (August 23, 1939)\nTo avoid fighting a two-front war against both the Western Allies and the Soviet Union, Hitler stunned the world by signing a non-aggression pact with his ideological archenemy, Soviet leader Joseph Stalin. \n* **Public Terms:** Germany and the USSR pledged not to attack each other for ten years.",
+              "vector_score": 0.6633,
+              "vector_rank": 6,
+              "score": 0.6633
+            }
+          ],
+          "rerank_enabled": false,
+          "timings_ms": {
+            "embed": 269.57,
+            "retrieve": 34.44,
+            "rerank": 0.0,
+            "generate": 4699.13
+          }
+        },
+        "rerank": {
+          "answer": "Britain and France pursued a policy of appeasement toward Nazi Germany to avoid another catastrophic war, driven by the following motivations:\n* **War Weariness:** Memories of World War I trench warfare made the publics deeply pacifist.\n* **Military Unpreparedness:** Both nations needed time to rearm and modernize their militaries.\n* **Guilt over Versailles:** Many British leaders believed the Treaty of Versailles was overly harsh and that some of Hitler's demands were legitimate.\n* **Fear of Communism:** Some Western conservatives viewed Nazi Germany as a useful bulwark against the spread of Soviet communism.",
+          "sources": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:23",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:23",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "by atrocities such as the Nanjing Massacre. Many historians consider this the true beginning of World War II in Asia.\n\n### The Policy of Appeasement\nFaced with German rearmament, Britain and France adopted a policy of **appeasement**—making diplomatic and territorial concessions to Hitler in hopes of avoiding another catastrophic war. Key motivations included:\n* **War Weariness:** Memories of the horrific trench warfare of World War I made the British and French publics deeply pacifist.\n* **Military Unpreparedness:** Both nations needed time to rearm and modernize their militaries.",
+              "vector_score": 0.7195,
+              "vector_rank": 2,
+              "score": 0.6438,
+              "lexical_overlap": 0.4167,
+              "rerank_score": 0.6438,
+              "rerank_rank": 1,
+              "rank_delta": 1
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:24",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:24",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "deeply pacifist.\n* **Military Unpreparedness:** Both nations needed time to rearm and modernize their militaries.\n* **Guilt over Versailles:** Many British leaders believed the Treaty of Versailles had been overly harsh and that some of Hitler's demands (such as uniting German-speaking peoples) were legitimate.\n* **Fear of Communism:** Some Western conservatives viewed Nazi Germany as a useful bulwark against the spread of Soviet communism.\n\n---\n\n## 5. Escalation in Europe (1936–1939)",
+              "vector_score": 0.7564,
+              "vector_rank": 1,
+              "score": 0.6298,
+              "lexical_overlap": 0.25,
+              "rerank_score": 0.6298,
+              "rerank_rank": 2,
+              "rank_delta": -1
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:25",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:25",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "Nazi Germany as a useful bulwark against the spread of Soviet communism.\n\n---\n\n## 5. Escalation in Europe (1936–1939)\n\nEmboldened by Western inaction, Hitler systematically dismantled the Treaty of Versailles and expanded German borders:\n\n1. **Remilitarization of the Rhineland (March 1936):** Hitler ordered German troops into the demilitarized Rhineland. France and Britain issued diplomatic protests but took no military action.",
+              "vector_score": 0.6846,
+              "vector_rank": 3,
+              "score": 0.6176,
+              "lexical_overlap": 0.4167,
+              "rerank_score": 0.6176,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:24",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:24",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "deeply pacifist.\n* **Military Unpreparedness:** Both nations needed time to rearm and modernize their militaries.\n* **Guilt over Versailles:** Many British leaders believed the Treaty of Versailles had been overly harsh and that some of Hitler's demands (such as uniting German-speaking peoples) were legitimate.\n* **Fear of Communism:** Some Western conservatives viewed Nazi Germany as a useful bulwark against the spread of Soviet communism.\n\n---\n\n## 5. Escalation in Europe (1936–1939)",
+              "vector_score": 0.7564,
+              "vector_rank": 1,
+              "score": 0.7564
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:23",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:23",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "by atrocities such as the Nanjing Massacre. Many historians consider this the true beginning of World War II in Asia.\n\n### The Policy of Appeasement\nFaced with German rearmament, Britain and France adopted a policy of **appeasement**—making diplomatic and territorial concessions to Hitler in hopes of avoiding another catastrophic war. Key motivations included:\n* **War Weariness:** Memories of the horrific trench warfare of World War I made the British and French publics deeply pacifist.\n* **Military Unpreparedness:** Both nations needed time to rearm and modernize their militaries.",
+              "vector_score": 0.7195,
+              "vector_rank": 2,
+              "score": 0.7195
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:25",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:25",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "Nazi Germany as a useful bulwark against the spread of Soviet communism.\n\n---\n\n## 5. Escalation in Europe (1936–1939)\n\nEmboldened by Western inaction, Hitler systematically dismantled the Treaty of Versailles and expanded German borders:\n\n1. **Remilitarization of the Rhineland (March 1936):** Hitler ordered German troops into the demilitarized Rhineland. France and Britain issued diplomatic protests but took no military action.",
+              "vector_score": 0.6846,
+              "vector_rank": 3,
+              "score": 0.6846
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:29",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:29",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "ethnic Germans, officially ending the policy of appeasement.\n\n---\n\n## 6. The Immediate Trigger: The Invasion of Poland\n\nFollowing the destruction of Czechoslovakia, Hitler turned his attention to Poland, demanding the return of the Free City of Danzig and extraterritorial transit routes across the Polish Corridor. Recognizing that Poland was next, Britain and France issued a formal guarantee to defend Polish independence on March 31, 1939.",
+              "vector_score": 0.6665,
+              "vector_rank": 4,
+              "score": 0.6665
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:28",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "to Germany without Czechoslovak representation. Chamberlain famously declared the agreement secured \"peace for our time.\"\n5. **Occupation of Czechoslovakia (March 1939):** Just six months later, Hitler broke the Munich Agreement, invading and occupying the remainder of the Czech lands (Bohemia and Moravia) and establishing a puppet state in Slovakia. This proved Hitler's ambitions were not limited to uniting ethnic Germans, officially ending the policy of appeasement.\n\n---\n\n## 6. The Immediate Trigger: The Invasion of Poland",
+              "vector_score": 0.6657,
+              "vector_rank": 5,
+              "score": 0.6657
+            },
+            {
+              "id": "the_origins_and_outbreak_of_world_war_ii.md:30",
+              "chunk_id": "the_origins_and_outbreak_of_world_war_ii.md:30",
+              "source": "the_origins_and_outbreak_of_world_war_ii.md",
+              "source_type": "inline",
+              "source_id": "sample-ww2",
+              "text": "that Poland was next, Britain and France issued a formal guarantee to defend Polish independence on March 31, 1939.\n\n### The Molotov-Ribbentrop Pact (August 23, 1939)\nTo avoid fighting a two-front war against both the Western Allies and the Soviet Union, Hitler stunned the world by signing a non-aggression pact with his ideological archenemy, Soviet leader Joseph Stalin. \n* **Public Terms:** Germany and the USSR pledged not to attack each other for ten years.",
+              "vector_score": 0.6633,
+              "vector_rank": 6,
+              "score": 0.6633
+            }
+          ],
+          "rerank_enabled": true,
+          "timings_ms": {
+            "embed": 386.85,
+            "retrieve": 39.31,
+            "rerank": 0.21,
+            "generate": 5071.55
+          }
+        }
+      }
+    },
+    {
+      "id": "q11",
+      "question": "How long can visa-exempt travelers stay in the Schengen Area?",
+      "category": "factual",
+      "source": "tourism_in_europe.md",
+      "responses": {
+        "vector": {
+          "answer": "Visa-exempt travelers can stay in the Schengen Area for up to 90 days within any 180-day period.",
+          "sources": [
+            {
+              "id": "tourism_in_europe.md:47",
+              "chunk_id": "tourism_in_europe.md:47",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "Liechtenstein, Norway, and Switzerland. Ireland and Cyprus are EU members that are not part of the Schengen Area.\n\nMany non-EU visitors, including citizens of the United States, Canada, the United Kingdom, Australia, and Japan, can stay in the Schengen Area visa-free for up to **90 days within any 180-day period**. Time spent in any Schengen country counts toward the same 90-day total.",
+              "vector_score": 0.7659,
+              "vector_rank": 1,
+              "score": 0.7659,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7659,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:48",
+              "chunk_id": "tourism_in_europe.md:48",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "for up to **90 days within any 180-day period**. Time spent in any Schengen country counts toward the same 90-day total.\n\n### The Entry/Exit System (EES) and ETIAS\nThe EU is digitizing its external border controls with two systems:\n* **The Entry/Exit System (EES)** replaces manual passport stamping for non-EU travelers with a digital record of entries and exits, including fingerprints and a facial image. It began a gradual rollout in **October 2025**.",
+              "vector_score": 0.7379,
+              "vector_rank": 2,
+              "score": 0.7379,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7379,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:46",
+              "chunk_id": "tourism_in_europe.md:46",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "in recent years, partly as a lower-carbon alternative to short-haul flights.\n\n---\n\n## 4. Borders, Visas, and Entry Rules\n\n### The Schengen Area\nThe **Schengen Area** allows passport-free travel between its member countries. It is named after the Schengen Agreement, signed in 1985 in the village of Schengen, Luxembourg. In January 2025, after Bulgaria and Romania fully joined, it comprised **29 countries**: 25 EU member states plus Iceland, Liechtenstein, Norway, and Switzerland. Ireland and Cyprus are EU members that are not part of the Schengen Area.",
+              "vector_score": 0.6248,
+              "vector_rank": 3,
+              "score": 0.6248,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.6248,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "tourism_in_europe.md:47",
+              "chunk_id": "tourism_in_europe.md:47",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "Liechtenstein, Norway, and Switzerland. Ireland and Cyprus are EU members that are not part of the Schengen Area.\n\nMany non-EU visitors, including citizens of the United States, Canada, the United Kingdom, Australia, and Japan, can stay in the Schengen Area visa-free for up to **90 days within any 180-day period**. Time spent in any Schengen country counts toward the same 90-day total.",
+              "vector_score": 0.7659,
+              "vector_rank": 1,
+              "score": 0.7659
+            },
+            {
+              "id": "tourism_in_europe.md:48",
+              "chunk_id": "tourism_in_europe.md:48",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "for up to **90 days within any 180-day period**. Time spent in any Schengen country counts toward the same 90-day total.\n\n### The Entry/Exit System (EES) and ETIAS\nThe EU is digitizing its external border controls with two systems:\n* **The Entry/Exit System (EES)** replaces manual passport stamping for non-EU travelers with a digital record of entries and exits, including fingerprints and a facial image. It began a gradual rollout in **October 2025**.",
+              "vector_score": 0.7379,
+              "vector_rank": 2,
+              "score": 0.7379
+            },
+            {
+              "id": "tourism_in_europe.md:46",
+              "chunk_id": "tourism_in_europe.md:46",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "in recent years, partly as a lower-carbon alternative to short-haul flights.\n\n---\n\n## 4. Borders, Visas, and Entry Rules\n\n### The Schengen Area\nThe **Schengen Area** allows passport-free travel between its member countries. It is named after the Schengen Agreement, signed in 1985 in the village of Schengen, Luxembourg. In January 2025, after Bulgaria and Romania fully joined, it comprised **29 countries**: 25 EU member states plus Iceland, Liechtenstein, Norway, and Switzerland. Ireland and Cyprus are EU members that are not part of the Schengen Area.",
+              "vector_score": 0.6248,
+              "vector_rank": 3,
+              "score": 0.6248
+            },
+            {
+              "id": "tourism_in_europe.md:49",
+              "chunk_id": "tourism_in_europe.md:49",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "record of entries and exits, including fingerprints and a facial image. It began a gradual rollout in **October 2025**.\n* **ETIAS (European Travel Information and Authorisation System)** will require visa-exempt travelers to obtain an online travel authorization before their trip, similar to the US ESTA. It is planned to launch after the EES is fully in place, and once issued it is expected to be valid for three years.",
+              "vector_score": 0.6239,
+              "vector_rank": 4,
+              "score": 0.6239
+            },
+            {
+              "id": "tourism_in_europe.md:35",
+              "chunk_id": "tourism_in_europe.md:35",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "and transport links that make it easy to visit several countries in one trip.\n\n---\n\n## 1. The Most Visited Countries\n\nA handful of countries account for most of Europe's international arrivals.\n\n* **France** is the most visited country in the world, with around 100 million international arrivals a year. Paris, the French Riviera (Côte d'Azur), the Loire Valley châteaux, the Alps, and Mont-Saint-Michel are its best-known draws. The Louvre is the most visited art museum in the world, with close to 9 million visitors a year.",
+              "vector_score": 0.6155,
+              "vector_rank": 5,
+              "score": 0.6155
+            },
+            {
+              "id": "tourism_in_europe.md:34",
+              "chunk_id": "tourism_in_europe.md:34",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "# Tourism in Europe: Destinations, Travel Rules, and the Overtourism Debate\n\nEurope is the most visited region in the world. According to UN Tourism (formerly the UNWTO), it receives roughly half of all international tourist arrivals worldwide, well over 700 million arrivals a year in the mid-2020s. Its appeal rests on a dense concentration of historic cities, UNESCO World Heritage Sites, varied coastlines and mountain ranges, and transport links that make it easy to visit several countries in one trip.\n\n---\n\n## 1. The Most Visited Countries",
+              "vector_score": 0.5997,
+              "vector_rank": 6,
+              "score": 0.5997
+            }
+          ],
+          "rerank_enabled": false,
+          "timings_ms": {
+            "embed": 316.15,
+            "retrieve": 41.51,
+            "rerank": 0.01,
+            "generate": 5125.72
+          }
+        },
+        "rerank": {
+          "answer": "Up to 90 days within any 180-day period.",
+          "sources": [
+            {
+              "id": "tourism_in_europe.md:47",
+              "chunk_id": "tourism_in_europe.md:47",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "Liechtenstein, Norway, and Switzerland. Ireland and Cyprus are EU members that are not part of the Schengen Area.\n\nMany non-EU visitors, including citizens of the United States, Canada, the United Kingdom, Australia, and Japan, can stay in the Schengen Area visa-free for up to **90 days within any 180-day period**. Time spent in any Schengen country counts toward the same 90-day total.",
+              "vector_score": 0.7659,
+              "vector_rank": 1,
+              "score": 0.7244,
+              "lexical_overlap": 0.6,
+              "rerank_score": 0.7244,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:48",
+              "chunk_id": "tourism_in_europe.md:48",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "for up to **90 days within any 180-day period**. Time spent in any Schengen country counts toward the same 90-day total.\n\n### The Entry/Exit System (EES) and ETIAS\nThe EU is digitizing its external border controls with two systems:\n* **The Entry/Exit System (EES)** replaces manual passport stamping for non-EU travelers with a digital record of entries and exits, including fingerprints and a facial image. It began a gradual rollout in **October 2025**.",
+              "vector_score": 0.7379,
+              "vector_rank": 2,
+              "score": 0.6284,
+              "lexical_overlap": 0.3,
+              "rerank_score": 0.6284,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:49",
+              "chunk_id": "tourism_in_europe.md:49",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "record of entries and exits, including fingerprints and a facial image. It began a gradual rollout in **October 2025**.\n* **ETIAS (European Travel Information and Authorisation System)** will require visa-exempt travelers to obtain an online travel authorization before their trip, similar to the US ESTA. It is planned to launch after the EES is fully in place, and once issued it is expected to be valid for three years.",
+              "vector_score": 0.6239,
+              "vector_rank": 4,
+              "score": 0.5679,
+              "lexical_overlap": 0.4,
+              "rerank_score": 0.5679,
+              "rerank_rank": 3,
+              "rank_delta": 1
+            }
+          ],
+          "candidates": [
+            {
+              "id": "tourism_in_europe.md:47",
+              "chunk_id": "tourism_in_europe.md:47",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "Liechtenstein, Norway, and Switzerland. Ireland and Cyprus are EU members that are not part of the Schengen Area.\n\nMany non-EU visitors, including citizens of the United States, Canada, the United Kingdom, Australia, and Japan, can stay in the Schengen Area visa-free for up to **90 days within any 180-day period**. Time spent in any Schengen country counts toward the same 90-day total.",
+              "vector_score": 0.7659,
+              "vector_rank": 1,
+              "score": 0.7659
+            },
+            {
+              "id": "tourism_in_europe.md:48",
+              "chunk_id": "tourism_in_europe.md:48",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "for up to **90 days within any 180-day period**. Time spent in any Schengen country counts toward the same 90-day total.\n\n### The Entry/Exit System (EES) and ETIAS\nThe EU is digitizing its external border controls with two systems:\n* **The Entry/Exit System (EES)** replaces manual passport stamping for non-EU travelers with a digital record of entries and exits, including fingerprints and a facial image. It began a gradual rollout in **October 2025**.",
+              "vector_score": 0.7379,
+              "vector_rank": 2,
+              "score": 0.7379
+            },
+            {
+              "id": "tourism_in_europe.md:46",
+              "chunk_id": "tourism_in_europe.md:46",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "in recent years, partly as a lower-carbon alternative to short-haul flights.\n\n---\n\n## 4. Borders, Visas, and Entry Rules\n\n### The Schengen Area\nThe **Schengen Area** allows passport-free travel between its member countries. It is named after the Schengen Agreement, signed in 1985 in the village of Schengen, Luxembourg. In January 2025, after Bulgaria and Romania fully joined, it comprised **29 countries**: 25 EU member states plus Iceland, Liechtenstein, Norway, and Switzerland. Ireland and Cyprus are EU members that are not part of the Schengen Area.",
+              "vector_score": 0.6248,
+              "vector_rank": 3,
+              "score": 0.6248
+            },
+            {
+              "id": "tourism_in_europe.md:49",
+              "chunk_id": "tourism_in_europe.md:49",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "record of entries and exits, including fingerprints and a facial image. It began a gradual rollout in **October 2025**.\n* **ETIAS (European Travel Information and Authorisation System)** will require visa-exempt travelers to obtain an online travel authorization before their trip, similar to the US ESTA. It is planned to launch after the EES is fully in place, and once issued it is expected to be valid for three years.",
+              "vector_score": 0.6239,
+              "vector_rank": 4,
+              "score": 0.6239
+            },
+            {
+              "id": "tourism_in_europe.md:35",
+              "chunk_id": "tourism_in_europe.md:35",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "and transport links that make it easy to visit several countries in one trip.\n\n---\n\n## 1. The Most Visited Countries\n\nA handful of countries account for most of Europe's international arrivals.\n\n* **France** is the most visited country in the world, with around 100 million international arrivals a year. Paris, the French Riviera (Côte d'Azur), the Loire Valley châteaux, the Alps, and Mont-Saint-Michel are its best-known draws. The Louvre is the most visited art museum in the world, with close to 9 million visitors a year.",
+              "vector_score": 0.6155,
+              "vector_rank": 5,
+              "score": 0.6155
+            },
+            {
+              "id": "tourism_in_europe.md:34",
+              "chunk_id": "tourism_in_europe.md:34",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "# Tourism in Europe: Destinations, Travel Rules, and the Overtourism Debate\n\nEurope is the most visited region in the world. According to UN Tourism (formerly the UNWTO), it receives roughly half of all international tourist arrivals worldwide, well over 700 million arrivals a year in the mid-2020s. Its appeal rests on a dense concentration of historic cities, UNESCO World Heritage Sites, varied coastlines and mountain ranges, and transport links that make it easy to visit several countries in one trip.\n\n---\n\n## 1. The Most Visited Countries",
+              "vector_score": 0.5997,
+              "vector_rank": 6,
+              "score": 0.5997
+            }
+          ],
+          "rerank_enabled": true,
+          "timings_ms": {
+            "embed": 348.21,
+            "retrieve": 40.37,
+            "rerank": 0.16,
+            "generate": 5005.26
+          }
+        }
+      }
+    },
+    {
+      "id": "q12",
+      "question": "What fee did Venice introduce for day-trippers, and when?",
+      "category": "factual",
+      "source": "tourism_in_europe.md",
+      "responses": {
+        "vector": {
+          "answer": "In 2024, Venice introduced an initial access fee of €5 for day-trippers on selected peak days. In 2025, the fee rose to €10 for visitors who book late.",
+          "sources": [
+            {
+              "id": "tourism_in_europe.md:52",
+              "chunk_id": "tourism_in_europe.md:52",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "debate: some destinations receive more visitors than their infrastructure, housing market, and residents can absorb.\n\n### Venice\nVenice, a city of roughly 50,000 residents in its historic center, receives tens of thousands of day visitors on peak days. In **2024** it became the first city in the world to charge day-trippers an **access fee**, initially **€5** on selected peak days. In 2025 the scheme was extended to more days and the fee rose to **€10** for visitors who book late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and",
+              "vector_score": 0.7266,
+              "vector_rank": 1,
+              "score": 0.7266,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7266,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:55",
+              "chunk_id": "tourism_in_europe.md:55",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.\n\n### Other Measures\nOther destinations have introduced caps and fees of their own:\n* **Dubrovnik** (Croatia), a filming location for *Game of Thrones*, limited the number of cruise ships that can dock each day.\n* **The Acropolis** in Athens introduced timed entry slots and a daily visitor cap in 2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.",
+              "vector_score": 0.706,
+              "vector_rank": 2,
+              "score": 0.706,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.706,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:56",
+              "chunk_id": "tourism_in_europe.md:56",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.\n* Many cities, including Paris, Rome, and Edinburgh, charge or have increased **tourist taxes** per night of accommodation.\n\n---\n\n## 6. Sustainable Tourism and the Future\n\nThe European Union's **Transition Pathway for Tourism** (2022) sets out a strategy for making the sector greener, more digital, and more resilient. Common themes across Europe include:",
+              "vector_score": 0.6519,
+              "vector_rank": 3,
+              "score": 0.6519,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.6519,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "tourism_in_europe.md:52",
+              "chunk_id": "tourism_in_europe.md:52",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "debate: some destinations receive more visitors than their infrastructure, housing market, and residents can absorb.\n\n### Venice\nVenice, a city of roughly 50,000 residents in its historic center, receives tens of thousands of day visitors on peak days. In **2024** it became the first city in the world to charge day-trippers an **access fee**, initially **€5** on selected peak days. In 2025 the scheme was extended to more days and the fee rose to **€10** for visitors who book late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and",
+              "vector_score": 0.7266,
+              "vector_rank": 1,
+              "score": 0.7266
+            },
+            {
+              "id": "tourism_in_europe.md:55",
+              "chunk_id": "tourism_in_europe.md:55",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.\n\n### Other Measures\nOther destinations have introduced caps and fees of their own:\n* **Dubrovnik** (Croatia), a filming location for *Game of Thrones*, limited the number of cruise ships that can dock each day.\n* **The Acropolis** in Athens introduced timed entry slots and a daily visitor cap in 2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.",
+              "vector_score": 0.706,
+              "vector_rank": 2,
+              "score": 0.706
+            },
+            {
+              "id": "tourism_in_europe.md:56",
+              "chunk_id": "tourism_in_europe.md:56",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.\n* Many cities, including Paris, Rome, and Edinburgh, charge or have increased **tourist taxes** per night of accommodation.\n\n---\n\n## 6. Sustainable Tourism and the Future\n\nThe European Union's **Transition Pathway for Tourism** (2022) sets out a strategy for making the sector greener, more digital, and more resilient. Common themes across Europe include:",
+              "vector_score": 0.6519,
+              "vector_rank": 3,
+              "score": 0.6519
+            },
+            {
+              "id": "tourism_in_europe.md:54",
+              "chunk_id": "tourism_in_europe.md:54",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city raised its tourist tax.\n\n### Amsterdam\nAmsterdam launched a \"Stay Away\" campaign in 2023 aimed at young British men visiting for parties, banned cannabis smoking in the streets of the Red Light District, and capped the number of overnight tourist stays. In 2024 it raised its tourist tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.",
+              "vector_score": 0.6443,
+              "vector_rank": 4,
+              "score": 0.6443
+            },
+            {
+              "id": "tourism_in_europe.md:53",
+              "chunk_id": "tourism_in_europe.md:53",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and capped tour groups at 25 people.\n\n### Barcelona and Spain\nIn 2024, thousands of residents in Barcelona, Málaga, Palma de Mallorca, and the Canary Islands protested against mass tourism, with some demonstrators in Barcelona symbolically spraying tourists with water pistols. A key grievance is housing: short-term holiday rentals are blamed for pushing up rents. Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city",
+              "vector_score": 0.6329,
+              "vector_rank": 5,
+              "score": 0.6329
+            },
+            {
+              "id": "tourism_in_europe.md:48",
+              "chunk_id": "tourism_in_europe.md:48",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "for up to **90 days within any 180-day period**. Time spent in any Schengen country counts toward the same 90-day total.\n\n### The Entry/Exit System (EES) and ETIAS\nThe EU is digitizing its external border controls with two systems:\n* **The Entry/Exit System (EES)** replaces manual passport stamping for non-EU travelers with a digital record of entries and exits, including fingerprints and a facial image. It began a gradual rollout in **October 2025**.",
+              "vector_score": 0.5841,
+              "vector_rank": 6,
+              "score": 0.5841
+            }
+          ],
+          "rerank_enabled": false,
+          "timings_ms": {
+            "embed": 292.68,
+            "retrieve": 38.53,
+            "rerank": 0.01,
+            "generate": 4197.97
+          }
+        },
+        "rerank": {
+          "answer": "In 2024, Venice introduced an access fee of €5 on selected peak days for day-trippers.",
+          "sources": [
+            {
+              "id": "tourism_in_europe.md:52",
+              "chunk_id": "tourism_in_europe.md:52",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "debate: some destinations receive more visitors than their infrastructure, housing market, and residents can absorb.\n\n### Venice\nVenice, a city of roughly 50,000 residents in its historic center, receives tens of thousands of day visitors on peak days. In **2024** it became the first city in the world to charge day-trippers an **access fee**, initially **€5** on selected peak days. In 2025 the scheme was extended to more days and the fee rose to **€10** for visitors who book late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and",
+              "vector_score": 0.7269,
+              "vector_rank": 1,
+              "score": 0.6952,
+              "lexical_overlap": 0.6,
+              "rerank_score": 0.6952,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:55",
+              "chunk_id": "tourism_in_europe.md:55",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.\n\n### Other Measures\nOther destinations have introduced caps and fees of their own:\n* **Dubrovnik** (Croatia), a filming location for *Game of Thrones*, limited the number of cruise ships that can dock each day.\n* **The Acropolis** in Athens introduced timed entry slots and a daily visitor cap in 2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.",
+              "vector_score": 0.7064,
+              "vector_rank": 2,
+              "score": 0.6048,
+              "lexical_overlap": 0.3,
+              "rerank_score": 0.6048,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:53",
+              "chunk_id": "tourism_in_europe.md:53",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and capped tour groups at 25 people.\n\n### Barcelona and Spain\nIn 2024, thousands of residents in Barcelona, Málaga, Palma de Mallorca, and the Canary Islands protested against mass tourism, with some demonstrators in Barcelona symbolically spraying tourists with water pistols. A key grievance is housing: short-term holiday rentals are blamed for pushing up rents. Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city",
+              "vector_score": 0.6331,
+              "vector_rank": 5,
+              "score": 0.5498,
+              "lexical_overlap": 0.3,
+              "rerank_score": 0.5498,
+              "rerank_rank": 3,
+              "rank_delta": 2
+            }
+          ],
+          "candidates": [
+            {
+              "id": "tourism_in_europe.md:52",
+              "chunk_id": "tourism_in_europe.md:52",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "debate: some destinations receive more visitors than their infrastructure, housing market, and residents can absorb.\n\n### Venice\nVenice, a city of roughly 50,000 residents in its historic center, receives tens of thousands of day visitors on peak days. In **2024** it became the first city in the world to charge day-trippers an **access fee**, initially **€5** on selected peak days. In 2025 the scheme was extended to more days and the fee rose to **€10** for visitors who book late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and",
+              "vector_score": 0.7269,
+              "vector_rank": 1,
+              "score": 0.7269
+            },
+            {
+              "id": "tourism_in_europe.md:55",
+              "chunk_id": "tourism_in_europe.md:55",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.\n\n### Other Measures\nOther destinations have introduced caps and fees of their own:\n* **Dubrovnik** (Croatia), a filming location for *Game of Thrones*, limited the number of cruise ships that can dock each day.\n* **The Acropolis** in Athens introduced timed entry slots and a daily visitor cap in 2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.",
+              "vector_score": 0.7064,
+              "vector_rank": 2,
+              "score": 0.7064
+            },
+            {
+              "id": "tourism_in_europe.md:56",
+              "chunk_id": "tourism_in_europe.md:56",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.\n* Many cities, including Paris, Rome, and Edinburgh, charge or have increased **tourist taxes** per night of accommodation.\n\n---\n\n## 6. Sustainable Tourism and the Future\n\nThe European Union's **Transition Pathway for Tourism** (2022) sets out a strategy for making the sector greener, more digital, and more resilient. Common themes across Europe include:",
+              "vector_score": 0.6522,
+              "vector_rank": 3,
+              "score": 0.6522
+            },
+            {
+              "id": "tourism_in_europe.md:54",
+              "chunk_id": "tourism_in_europe.md:54",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city raised its tourist tax.\n\n### Amsterdam\nAmsterdam launched a \"Stay Away\" campaign in 2023 aimed at young British men visiting for parties, banned cannabis smoking in the streets of the Red Light District, and capped the number of overnight tourist stays. In 2024 it raised its tourist tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.",
+              "vector_score": 0.6448,
+              "vector_rank": 4,
+              "score": 0.6448
+            },
+            {
+              "id": "tourism_in_europe.md:53",
+              "chunk_id": "tourism_in_europe.md:53",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and capped tour groups at 25 people.\n\n### Barcelona and Spain\nIn 2024, thousands of residents in Barcelona, Málaga, Palma de Mallorca, and the Canary Islands protested against mass tourism, with some demonstrators in Barcelona symbolically spraying tourists with water pistols. A key grievance is housing: short-term holiday rentals are blamed for pushing up rents. Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city",
+              "vector_score": 0.6331,
+              "vector_rank": 5,
+              "score": 0.6331
+            },
+            {
+              "id": "tourism_in_europe.md:48",
+              "chunk_id": "tourism_in_europe.md:48",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "for up to **90 days within any 180-day period**. Time spent in any Schengen country counts toward the same 90-day total.\n\n### The Entry/Exit System (EES) and ETIAS\nThe EU is digitizing its external border controls with two systems:\n* **The Entry/Exit System (EES)** replaces manual passport stamping for non-EU travelers with a digital record of entries and exits, including fingerprints and a facial image. It began a gradual rollout in **October 2025**.",
+              "vector_score": 0.5839,
+              "vector_rank": 6,
+              "score": 0.5839
+            }
+          ],
+          "rerank_enabled": true,
+          "timings_ms": {
+            "embed": 354.04,
+            "retrieve": 43.43,
+            "rerank": 0.24,
+            "generate": 835.96
+          }
+        }
+      }
+    },
+    {
+      "id": "q13",
+      "question": "Which measures have Barcelona and Amsterdam taken against overtourism?",
+      "category": "multi_part",
+      "source": "tourism_in_europe.md",
+      "responses": {
+        "vector": {
+          "answer": "Barcelona has raised its tourist tax, and announced plans to eliminate all of its roughly 10,000 licensed tourist apartments by 2028. \n\nAmsterdam launched a \"Stay Away\" campaign in 2023 targeting young British men, banned cannabis smoking in the streets of the Red Light District, capped the number of overnight tourist stays, raised its tourist tax to 12.5% of the room price, and decided to reduce the number of river cruise ships.",
+          "sources": [
+            {
+              "id": "tourism_in_europe.md:54",
+              "chunk_id": "tourism_in_europe.md:54",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city raised its tourist tax.\n\n### Amsterdam\nAmsterdam launched a \"Stay Away\" campaign in 2023 aimed at young British men visiting for parties, banned cannabis smoking in the streets of the Red Light District, and capped the number of overnight tourist stays. In 2024 it raised its tourist tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.",
+              "vector_score": 0.836,
+              "vector_rank": 1,
+              "score": 0.836,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.836,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:53",
+              "chunk_id": "tourism_in_europe.md:53",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and capped tour groups at 25 people.\n\n### Barcelona and Spain\nIn 2024, thousands of residents in Barcelona, Málaga, Palma de Mallorca, and the Canary Islands protested against mass tourism, with some demonstrators in Barcelona symbolically spraying tourists with water pistols. A key grievance is housing: short-term holiday rentals are blamed for pushing up rents. Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city",
+              "vector_score": 0.7698,
+              "vector_rank": 2,
+              "score": 0.7698,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7698,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:55",
+              "chunk_id": "tourism_in_europe.md:55",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.\n\n### Other Measures\nOther destinations have introduced caps and fees of their own:\n* **Dubrovnik** (Croatia), a filming location for *Game of Thrones*, limited the number of cruise ships that can dock each day.\n* **The Acropolis** in Athens introduced timed entry slots and a daily visitor cap in 2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.",
+              "vector_score": 0.7374,
+              "vector_rank": 3,
+              "score": 0.7374,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7374,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "tourism_in_europe.md:54",
+              "chunk_id": "tourism_in_europe.md:54",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city raised its tourist tax.\n\n### Amsterdam\nAmsterdam launched a \"Stay Away\" campaign in 2023 aimed at young British men visiting for parties, banned cannabis smoking in the streets of the Red Light District, and capped the number of overnight tourist stays. In 2024 it raised its tourist tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.",
+              "vector_score": 0.836,
+              "vector_rank": 1,
+              "score": 0.836
+            },
+            {
+              "id": "tourism_in_europe.md:53",
+              "chunk_id": "tourism_in_europe.md:53",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and capped tour groups at 25 people.\n\n### Barcelona and Spain\nIn 2024, thousands of residents in Barcelona, Málaga, Palma de Mallorca, and the Canary Islands protested against mass tourism, with some demonstrators in Barcelona symbolically spraying tourists with water pistols. A key grievance is housing: short-term holiday rentals are blamed for pushing up rents. Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city",
+              "vector_score": 0.7698,
+              "vector_rank": 2,
+              "score": 0.7698
+            },
+            {
+              "id": "tourism_in_europe.md:55",
+              "chunk_id": "tourism_in_europe.md:55",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.\n\n### Other Measures\nOther destinations have introduced caps and fees of their own:\n* **Dubrovnik** (Croatia), a filming location for *Game of Thrones*, limited the number of cruise ships that can dock each day.\n* **The Acropolis** in Athens introduced timed entry slots and a daily visitor cap in 2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.",
+              "vector_score": 0.7374,
+              "vector_rank": 3,
+              "score": 0.7374
+            },
+            {
+              "id": "tourism_in_europe.md:52",
+              "chunk_id": "tourism_in_europe.md:52",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "debate: some destinations receive more visitors than their infrastructure, housing market, and residents can absorb.\n\n### Venice\nVenice, a city of roughly 50,000 residents in its historic center, receives tens of thousands of day visitors on peak days. In **2024** it became the first city in the world to charge day-trippers an **access fee**, initially **€5** on selected peak days. In 2025 the scheme was extended to more days and the fee rose to **€10** for visitors who book late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and",
+              "vector_score": 0.7284,
+              "vector_rank": 4,
+              "score": 0.7284
+            },
+            {
+              "id": "tourism_in_europe.md:56",
+              "chunk_id": "tourism_in_europe.md:56",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.\n* Many cities, including Paris, Rome, and Edinburgh, charge or have increased **tourist taxes** per night of accommodation.\n\n---\n\n## 6. Sustainable Tourism and the Future\n\nThe European Union's **Transition Pathway for Tourism** (2022) sets out a strategy for making the sector greener, more digital, and more resilient. Common themes across Europe include:",
+              "vector_score": 0.7131,
+              "vector_rank": 5,
+              "score": 0.7131
+            },
+            {
+              "id": "tourism_in_europe.md:58",
+              "chunk_id": "tourism_in_europe.md:58",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "banned domestic flights on routes that can be covered by train in under two and a half hours (in force since 2023).\n* **Climate adaptation**, as more frequent summer heatwaves and wildfires in southern Europe (for example on the Greek island of Rhodes in 2023) are expected to shift some demand toward northern Europe and toward spring and autumn.\n\nTourism remains one of Europe's most important industries, and the challenge for the coming decade is keeping its economic benefits while protecting residents' quality of life and the places visitors come to see.",
+              "vector_score": 0.6794,
+              "vector_rank": 6,
+              "score": 0.6794
+            }
+          ],
+          "rerank_enabled": false,
+          "timings_ms": {
+            "embed": 294.65,
+            "retrieve": 44.37,
+            "rerank": 0.01,
+            "generate": 5894.97
+          }
+        },
+        "rerank": {
+          "answer": "Barcelona has announced plans to eliminate all of its roughly 10,000 licensed tourist apartments by 2028 and raised its tourist tax. \n\nAmsterdam launched a \"Stay Away\" campaign in 2023 targeting young British men, banned cannabis smoking in the Red Light District streets, capped the number of overnight tourist stays, raised its tourist tax to 12.5% of the room price in 2024, and decided to reduce the number of river cruise ships.",
+          "sources": [
+            {
+              "id": "tourism_in_europe.md:54",
+              "chunk_id": "tourism_in_europe.md:54",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city raised its tourist tax.\n\n### Amsterdam\nAmsterdam launched a \"Stay Away\" campaign in 2023 aimed at young British men visiting for parties, banned cannabis smoking in the streets of the Red Light District, and capped the number of overnight tourist stays. In 2024 it raised its tourist tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.",
+              "vector_score": 0.836,
+              "vector_rank": 1,
+              "score": 0.7103,
+              "lexical_overlap": 0.3333,
+              "rerank_score": 0.7103,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:53",
+              "chunk_id": "tourism_in_europe.md:53",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and capped tour groups at 25 people.\n\n### Barcelona and Spain\nIn 2024, thousands of residents in Barcelona, Málaga, Palma de Mallorca, and the Canary Islands protested against mass tourism, with some demonstrators in Barcelona symbolically spraying tourists with water pistols. A key grievance is housing: short-term holiday rentals are blamed for pushing up rents. Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city",
+              "vector_score": 0.7698,
+              "vector_rank": 2,
+              "score": 0.6607,
+              "lexical_overlap": 0.3333,
+              "rerank_score": 0.6607,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "tourism_in_europe.md:55",
+              "chunk_id": "tourism_in_europe.md:55",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.\n\n### Other Measures\nOther destinations have introduced caps and fees of their own:\n* **Dubrovnik** (Croatia), a filming location for *Game of Thrones*, limited the number of cruise ships that can dock each day.\n* **The Acropolis** in Athens introduced timed entry slots and a daily visitor cap in 2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.",
+              "vector_score": 0.7374,
+              "vector_rank": 3,
+              "score": 0.6364,
+              "lexical_overlap": 0.3333,
+              "rerank_score": 0.6364,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "tourism_in_europe.md:54",
+              "chunk_id": "tourism_in_europe.md:54",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city raised its tourist tax.\n\n### Amsterdam\nAmsterdam launched a \"Stay Away\" campaign in 2023 aimed at young British men visiting for parties, banned cannabis smoking in the streets of the Red Light District, and capped the number of overnight tourist stays. In 2024 it raised its tourist tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.",
+              "vector_score": 0.836,
+              "vector_rank": 1,
+              "score": 0.836
+            },
+            {
+              "id": "tourism_in_europe.md:53",
+              "chunk_id": "tourism_in_europe.md:53",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and capped tour groups at 25 people.\n\n### Barcelona and Spain\nIn 2024, thousands of residents in Barcelona, Málaga, Palma de Mallorca, and the Canary Islands protested against mass tourism, with some demonstrators in Barcelona symbolically spraying tourists with water pistols. A key grievance is housing: short-term holiday rentals are blamed for pushing up rents. Barcelona announced plans to **eliminate all of its roughly 10,000 licensed tourist apartments by 2028**, and the city",
+              "vector_score": 0.7698,
+              "vector_rank": 2,
+              "score": 0.7698
+            },
+            {
+              "id": "tourism_in_europe.md:55",
+              "chunk_id": "tourism_in_europe.md:55",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "tax to **12.5%** of the room price, among the highest in Europe, and decided to reduce the number of river cruise ships.\n\n### Other Measures\nOther destinations have introduced caps and fees of their own:\n* **Dubrovnik** (Croatia), a filming location for *Game of Thrones*, limited the number of cruise ships that can dock each day.\n* **The Acropolis** in Athens introduced timed entry slots and a daily visitor cap in 2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.",
+              "vector_score": 0.7374,
+              "vector_rank": 3,
+              "score": 0.7374
+            },
+            {
+              "id": "tourism_in_europe.md:52",
+              "chunk_id": "tourism_in_europe.md:52",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "debate: some destinations receive more visitors than their infrastructure, housing market, and residents can absorb.\n\n### Venice\nVenice, a city of roughly 50,000 residents in its historic center, receives tens of thousands of day visitors on peak days. In **2024** it became the first city in the world to charge day-trippers an **access fee**, initially **€5** on selected peak days. In 2025 the scheme was extended to more days and the fee rose to **€10** for visitors who book late. Venice also banned large cruise ships from the Giudecca Canal and the area around St. Mark's Square in 2021, and",
+              "vector_score": 0.7284,
+              "vector_rank": 4,
+              "score": 0.7284
+            },
+            {
+              "id": "tourism_in_europe.md:56",
+              "chunk_id": "tourism_in_europe.md:56",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "2023.\n* **Hallstatt** (Austria) and the **Cinque Terre** (Italy) have experimented with limits on tour buses and hikers.\n* Many cities, including Paris, Rome, and Edinburgh, charge or have increased **tourist taxes** per night of accommodation.\n\n---\n\n## 6. Sustainable Tourism and the Future\n\nThe European Union's **Transition Pathway for Tourism** (2022) sets out a strategy for making the sector greener, more digital, and more resilient. Common themes across Europe include:",
+              "vector_score": 0.7131,
+              "vector_rank": 5,
+              "score": 0.7131
+            },
+            {
+              "id": "tourism_in_europe.md:58",
+              "chunk_id": "tourism_in_europe.md:58",
+              "source": "tourism_in_europe.md",
+              "source_type": "inline",
+              "source_id": "sample-europe-tourism",
+              "text": "banned domestic flights on routes that can be covered by train in under two and a half hours (in force since 2023).\n* **Climate adaptation**, as more frequent summer heatwaves and wildfires in southern Europe (for example on the Greek island of Rhodes in 2023) are expected to shift some demand toward northern Europe and toward spring and autumn.\n\nTourism remains one of Europe's most important industries, and the challenge for the coming decade is keeping its economic benefits while protecting residents' quality of life and the places visitors come to see.",
+              "vector_score": 0.6794,
+              "vector_rank": 6,
+              "score": 0.6794
+            }
+          ],
+          "rerank_enabled": true,
+          "timings_ms": {
+            "embed": 330.75,
+            "retrieve": 34.68,
+            "rerank": 0.17,
+            "generate": 6053.0
+          }
+        }
+      }
+    },
+    {
+      "id": "q14",
+      "question": "Which film started the Marvel Cinematic Universe, and who starred in it?",
+      "category": "factual",
+      "source": "marvel_cinematic_universe_phases.md",
+      "responses": {
+        "vector": {
+          "answer": "*Iron Man* (2008) started the Marvel Cinematic Universe, starring Robert Downey Jr. as Tony Stark.",
+          "sources": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:59",
+              "chunk_id": "marvel_cinematic_universe_phases.md:59",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "# The Marvel Cinematic Universe: A Phase-by-Phase History\n\nThe **Marvel Cinematic Universe (MCU)** is a media franchise of interconnected superhero films and television series produced by **Marvel Studios**, based on characters from Marvel Comics. It began with *Iron Man* (2008), starring **Robert Downey Jr.** as Tony Stark, and became the highest-grossing film franchise of all time, with a combined worldwide box office of more than $30 billion. Its defining feature is a shared continuity: characters, events, and plot threads carry over between films, culminating in large crossover \"event\"",
+              "vector_score": 0.7046,
+              "vector_rank": 1,
+              "score": 0.7046,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7046,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:65",
+              "chunk_id": "marvel_cinematic_universe_phases.md:65",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "|\n| *Thor* | May 6, 2011 |\n| *Captain America: The First Avenger* | July 22, 2011 |\n| *The Avengers* | May 4, 2012 |\n\n*Iron Man*, starring **Robert Downey Jr.** as Tony Stark and directed by Jon Favreau, was a critical and commercial success that launched the franchise. Phase One culminated in ***The Avengers*** (2012), directed by Joss Whedon, which brought Iron Man, Captain America (Chris Evans), Thor (Chris Hemsworth), the Hulk (Mark Ruffalo), Black Widow (Scarlett Johansson), and Hawkeye (Jeremy Renner) together against Loki (Tom Hiddleston). It grossed over $1.5 billion worldwide,",
+              "vector_score": 0.6877,
+              "vector_rank": 2,
+              "score": 0.6877,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.6877,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:64",
+              "chunk_id": "marvel_cinematic_universe_phases.md:64",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "who first appeared in a post-credits scene of *Iron Man*. These post-credits teasers became a signature MCU device.\n\n| Film | U.S. release |\n|---|---|\n| *Iron Man* | May 2, 2008 |\n| *The Incredible Hulk* | June 13, 2008 |\n| *Iron Man 2* | May 7, 2010 |\n| *Thor* | May 6, 2011 |\n| *Captain America: The First Avenger* | July 22, 2011 |\n| *The Avengers* | May 4, 2012 |",
+              "vector_score": 0.6835,
+              "vector_rank": 3,
+              "score": 0.6835,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.6835,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:59",
+              "chunk_id": "marvel_cinematic_universe_phases.md:59",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "# The Marvel Cinematic Universe: A Phase-by-Phase History\n\nThe **Marvel Cinematic Universe (MCU)** is a media franchise of interconnected superhero films and television series produced by **Marvel Studios**, based on characters from Marvel Comics. It began with *Iron Man* (2008), starring **Robert Downey Jr.** as Tony Stark, and became the highest-grossing film franchise of all time, with a combined worldwide box office of more than $30 billion. Its defining feature is a shared continuity: characters, events, and plot threads carry over between films, culminating in large crossover \"event\"",
+              "vector_score": 0.7046,
+              "vector_rank": 1,
+              "score": 0.7046
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:65",
+              "chunk_id": "marvel_cinematic_universe_phases.md:65",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "|\n| *Thor* | May 6, 2011 |\n| *Captain America: The First Avenger* | July 22, 2011 |\n| *The Avengers* | May 4, 2012 |\n\n*Iron Man*, starring **Robert Downey Jr.** as Tony Stark and directed by Jon Favreau, was a critical and commercial success that launched the franchise. Phase One culminated in ***The Avengers*** (2012), directed by Joss Whedon, which brought Iron Man, Captain America (Chris Evans), Thor (Chris Hemsworth), the Hulk (Mark Ruffalo), Black Widow (Scarlett Johansson), and Hawkeye (Jeremy Renner) together against Loki (Tom Hiddleston). It grossed over $1.5 billion worldwide,",
+              "vector_score": 0.6877,
+              "vector_rank": 2,
+              "score": 0.6877
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:64",
+              "chunk_id": "marvel_cinematic_universe_phases.md:64",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "who first appeared in a post-credits scene of *Iron Man*. These post-credits teasers became a signature MCU device.\n\n| Film | U.S. release |\n|---|---|\n| *Iron Man* | May 2, 2008 |\n| *The Incredible Hulk* | June 13, 2008 |\n| *Iron Man 2* | May 7, 2010 |\n| *Thor* | May 6, 2011 |\n| *Captain America: The First Avenger* | July 22, 2011 |\n| *The Avengers* | May 4, 2012 |",
+              "vector_score": 0.6835,
+              "vector_rank": 3,
+              "score": 0.6835
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:63",
+              "chunk_id": "marvel_cinematic_universe_phases.md:63",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "Company acquired Marvel Entertainment for about $4 billion**.\n\n---\n\n## 2. Phase One (2008–2012): Assembling the Team\n\nPhase One introduced the founding Avengers in solo films, linked by the spy agency **S.H.I.E.L.D.** and its director **Nick Fury** (Samuel L. Jackson), who first appeared in a post-credits scene of *Iron Man*. These post-credits teasers became a signature MCU device.",
+              "vector_score": 0.6692,
+              "vector_rank": 4,
+              "score": 0.6692
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:62",
+              "chunk_id": "marvel_cinematic_universe_phases.md:62",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "Fox. This left Marvel with what were then considered \"second-tier\" heroes such as Iron Man, Thor, and Captain America.\n\nIn 2005, Marvel secured a financing deal to produce its own films. **Kevin Feige**, who became president of Marvel Studios in 2007, championed the idea of a single connected universe in which characters would cross over between films, as they do in the comics. In **2009**, **The Walt Disney Company acquired Marvel Entertainment for about $4 billion**.\n\n---\n\n## 2. Phase One (2008–2012): Assembling the Team",
+              "vector_score": 0.6596,
+              "vector_rank": 5,
+              "score": 0.6596
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:66",
+              "chunk_id": "marvel_cinematic_universe_phases.md:66",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "Johansson), and Hawkeye (Jeremy Renner) together against Loki (Tom Hiddleston). It grossed over $1.5 billion worldwide, proving the shared-universe model worked.\n\n---\n\n## 3. Phase Two (2013–2015): Expanding the Universe\n\nPhase Two explored the consequences of the Battle of New York and broadened the universe into space.",
+              "vector_score": 0.6596,
+              "vector_rank": 6,
+              "score": 0.6596
+            }
+          ],
+          "rerank_enabled": false,
+          "timings_ms": {
+            "embed": 248.32,
+            "retrieve": 49.88,
+            "rerank": 0.0,
+            "generate": 6559.25
+          }
+        },
+        "rerank": {
+          "answer": "*Iron Man* (2008) started the Marvel Cinematic Universe, starring Robert Downey Jr. as Tony Stark.",
+          "sources": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:59",
+              "chunk_id": "marvel_cinematic_universe_phases.md:59",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "# The Marvel Cinematic Universe: A Phase-by-Phase History\n\nThe **Marvel Cinematic Universe (MCU)** is a media franchise of interconnected superhero films and television series produced by **Marvel Studios**, based on characters from Marvel Comics. It began with *Iron Man* (2008), starring **Robert Downey Jr.** as Tony Stark, and became the highest-grossing film franchise of all time, with a combined worldwide box office of more than $30 billion. Its defining feature is a shared continuity: characters, events, and plot threads carry over between films, culminating in large crossover \"event\"",
+              "vector_score": 0.7043,
+              "vector_rank": 1,
+              "score": 0.6782,
+              "lexical_overlap": 0.6,
+              "rerank_score": 0.6782,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:62",
+              "chunk_id": "marvel_cinematic_universe_phases.md:62",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "Fox. This left Marvel with what were then considered \"second-tier\" heroes such as Iron Man, Thor, and Captain America.\n\nIn 2005, Marvel secured a financing deal to produce its own films. **Kevin Feige**, who became president of Marvel Studios in 2007, championed the idea of a single connected universe in which characters would cross over between films, as they do in the comics. In **2009**, **The Walt Disney Company acquired Marvel Entertainment for about $4 billion**.\n\n---\n\n## 2. Phase One (2008–2012): Assembling the Team",
+              "vector_score": 0.6586,
+              "vector_rank": 6,
+              "score": 0.644,
+              "lexical_overlap": 0.6,
+              "rerank_score": 0.644,
+              "rerank_rank": 2,
+              "rank_delta": 4
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:63",
+              "chunk_id": "marvel_cinematic_universe_phases.md:63",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "Company acquired Marvel Entertainment for about $4 billion**.\n\n---\n\n## 2. Phase One (2008–2012): Assembling the Team\n\nPhase One introduced the founding Avengers in solo films, linked by the spy agency **S.H.I.E.L.D.** and its director **Nick Fury** (Samuel L. Jackson), who first appeared in a post-credits scene of *Iron Man*. These post-credits teasers became a signature MCU device.",
+              "vector_score": 0.6684,
+              "vector_rank": 4,
+              "score": 0.6013,
+              "lexical_overlap": 0.4,
+              "rerank_score": 0.6013,
+              "rerank_rank": 3,
+              "rank_delta": 1
+            }
+          ],
+          "candidates": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:59",
+              "chunk_id": "marvel_cinematic_universe_phases.md:59",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "# The Marvel Cinematic Universe: A Phase-by-Phase History\n\nThe **Marvel Cinematic Universe (MCU)** is a media franchise of interconnected superhero films and television series produced by **Marvel Studios**, based on characters from Marvel Comics. It began with *Iron Man* (2008), starring **Robert Downey Jr.** as Tony Stark, and became the highest-grossing film franchise of all time, with a combined worldwide box office of more than $30 billion. Its defining feature is a shared continuity: characters, events, and plot threads carry over between films, culminating in large crossover \"event\"",
+              "vector_score": 0.7043,
+              "vector_rank": 1,
+              "score": 0.7043
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:65",
+              "chunk_id": "marvel_cinematic_universe_phases.md:65",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "|\n| *Thor* | May 6, 2011 |\n| *Captain America: The First Avenger* | July 22, 2011 |\n| *The Avengers* | May 4, 2012 |\n\n*Iron Man*, starring **Robert Downey Jr.** as Tony Stark and directed by Jon Favreau, was a critical and commercial success that launched the franchise. Phase One culminated in ***The Avengers*** (2012), directed by Joss Whedon, which brought Iron Man, Captain America (Chris Evans), Thor (Chris Hemsworth), the Hulk (Mark Ruffalo), Black Widow (Scarlett Johansson), and Hawkeye (Jeremy Renner) together against Loki (Tom Hiddleston). It grossed over $1.5 billion worldwide,",
+              "vector_score": 0.6875,
+              "vector_rank": 2,
+              "score": 0.6875
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:64",
+              "chunk_id": "marvel_cinematic_universe_phases.md:64",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "who first appeared in a post-credits scene of *Iron Man*. These post-credits teasers became a signature MCU device.\n\n| Film | U.S. release |\n|---|---|\n| *Iron Man* | May 2, 2008 |\n| *The Incredible Hulk* | June 13, 2008 |\n| *Iron Man 2* | May 7, 2010 |\n| *Thor* | May 6, 2011 |\n| *Captain America: The First Avenger* | July 22, 2011 |\n| *The Avengers* | May 4, 2012 |",
+              "vector_score": 0.6833,
+              "vector_rank": 3,
+              "score": 0.6833
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:63",
+              "chunk_id": "marvel_cinematic_universe_phases.md:63",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "Company acquired Marvel Entertainment for about $4 billion**.\n\n---\n\n## 2. Phase One (2008–2012): Assembling the Team\n\nPhase One introduced the founding Avengers in solo films, linked by the spy agency **S.H.I.E.L.D.** and its director **Nick Fury** (Samuel L. Jackson), who first appeared in a post-credits scene of *Iron Man*. These post-credits teasers became a signature MCU device.",
+              "vector_score": 0.6684,
+              "vector_rank": 4,
+              "score": 0.6684
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:66",
+              "chunk_id": "marvel_cinematic_universe_phases.md:66",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "Johansson), and Hawkeye (Jeremy Renner) together against Loki (Tom Hiddleston). It grossed over $1.5 billion worldwide, proving the shared-universe model worked.\n\n---\n\n## 3. Phase Two (2013–2015): Expanding the Universe\n\nPhase Two explored the consequences of the Battle of New York and broadened the universe into space.",
+              "vector_score": 0.659,
+              "vector_rank": 5,
+              "score": 0.659
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:62",
+              "chunk_id": "marvel_cinematic_universe_phases.md:62",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "Fox. This left Marvel with what were then considered \"second-tier\" heroes such as Iron Man, Thor, and Captain America.\n\nIn 2005, Marvel secured a financing deal to produce its own films. **Kevin Feige**, who became president of Marvel Studios in 2007, championed the idea of a single connected universe in which characters would cross over between films, as they do in the comics. In **2009**, **The Walt Disney Company acquired Marvel Entertainment for about $4 billion**.\n\n---\n\n## 2. Phase One (2008–2012): Assembling the Team",
+              "vector_score": 0.6586,
+              "vector_rank": 6,
+              "score": 0.6586
+            }
+          ],
+          "rerank_enabled": true,
+          "timings_ms": {
+            "embed": 298.61,
+            "retrieve": 33.77,
+            "rerank": 0.16,
+            "generate": 639.62
+          }
+        }
+      }
+    },
+    {
+      "id": "q15",
+      "question": "Why did Marvel replace Avengers: The Kang Dynasty with Avengers: Doomsday, and who plays the new villain?",
+      "category": "multi_part",
+      "source": "marvel_cinematic_universe_phases.md",
+      "responses": {
+        "vector": {
+          "answer": "Marvel dropped Kang as its main villain and replaced the film after dismissing Jonathan Majors, the actor who played Kang, in December 2023. Robert Downey Jr. plays the new villain, Victor von Doom (Doctor Doom).",
+          "sources": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:85",
+              "chunk_id": "marvel_cinematic_universe_phases.md:85",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "**Joseph Quinn** (Johnny Storm), and **Ebon Moss-Bachrach** (Ben Grimm), facing **Galactus** and the **Silver Surfer**.\n\n***Avengers: Doomsday*** replaced the planned *Avengers: The Kang Dynasty*. Marvel dropped Kang as its main villain after dismissing **Jonathan Majors**, the actor who played him, in December 2023. At San Diego Comic-Con in **July 2024**, Marvel announced *Doomsday* with **Robert Downey Jr.** as the new villain, **Victor von Doom (Doctor Doom)**.",
+              "vector_score": 0.8166,
+              "vector_rank": 1,
+              "score": 0.8166,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.8166,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:86",
+              "chunk_id": "marvel_cinematic_universe_phases.md:86",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "2024**, Marvel announced *Doomsday* with **Robert Downey Jr.** as the new villain, **Victor von Doom (Doctor Doom)**.\n\n*Avengers: Doomsday* is directed by the Russo brothers and brings together the Avengers, the New Avengers, the Fantastic Four, and characters from Fox's X-Men films.\n\n***Avengers: Secret Wars***, scheduled for December 2027, is planned as the conclusion of the Multiverse Saga, named after the 1984 and 2015 Marvel Comics crossover events.\n\n---\n\n## 8. Legacy and Influence",
+              "vector_score": 0.7331,
+              "vector_rank": 2,
+              "score": 0.7331,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7331,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:83",
+              "chunk_id": "marvel_cinematic_universe_phases.md:83",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "of the Multiverse Saga\n\nPhase Six concludes the Multiverse Saga with two Avengers films directed by the Russo brothers.\n\n| Film | U.S. release |\n|---|---|\n| *The Fantastic Four: First Steps* | July 25, 2025 |\n| *Spider-Man: Brand New Day* | July 31, 2026 |\n| *Avengers: Doomsday* | December 18, 2026 |\n| *Avengers: Secret Wars* | December 17, 2027 (scheduled) |",
+              "vector_score": 0.6801,
+              "vector_rank": 3,
+              "score": 0.6801,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.6801,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:85",
+              "chunk_id": "marvel_cinematic_universe_phases.md:85",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "**Joseph Quinn** (Johnny Storm), and **Ebon Moss-Bachrach** (Ben Grimm), facing **Galactus** and the **Silver Surfer**.\n\n***Avengers: Doomsday*** replaced the planned *Avengers: The Kang Dynasty*. Marvel dropped Kang as its main villain after dismissing **Jonathan Majors**, the actor who played him, in December 2023. At San Diego Comic-Con in **July 2024**, Marvel announced *Doomsday* with **Robert Downey Jr.** as the new villain, **Victor von Doom (Doctor Doom)**.",
+              "vector_score": 0.8166,
+              "vector_rank": 1,
+              "score": 0.8166
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:86",
+              "chunk_id": "marvel_cinematic_universe_phases.md:86",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "2024**, Marvel announced *Doomsday* with **Robert Downey Jr.** as the new villain, **Victor von Doom (Doctor Doom)**.\n\n*Avengers: Doomsday* is directed by the Russo brothers and brings together the Avengers, the New Avengers, the Fantastic Four, and characters from Fox's X-Men films.\n\n***Avengers: Secret Wars***, scheduled for December 2027, is planned as the conclusion of the Multiverse Saga, named after the 1984 and 2015 Marvel Comics crossover events.\n\n---\n\n## 8. Legacy and Influence",
+              "vector_score": 0.7331,
+              "vector_rank": 2,
+              "score": 0.7331
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:83",
+              "chunk_id": "marvel_cinematic_universe_phases.md:83",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "of the Multiverse Saga\n\nPhase Six concludes the Multiverse Saga with two Avengers films directed by the Russo brothers.\n\n| Film | U.S. release |\n|---|---|\n| *The Fantastic Four: First Steps* | July 25, 2025 |\n| *Spider-Man: Brand New Day* | July 31, 2026 |\n| *Avengers: Doomsday* | December 18, 2026 |\n| *Avengers: Secret Wars* | December 17, 2027 (scheduled) |",
+              "vector_score": 0.6801,
+              "vector_rank": 3,
+              "score": 0.6801
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:84",
+              "chunk_id": "marvel_cinematic_universe_phases.md:84",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "July 31, 2026 |\n| *Avengers: Doomsday* | December 18, 2026 |\n| *Avengers: Secret Wars* | December 17, 2027 (scheduled) |\n\n***The Fantastic Four: First Steps*** brought the Fantastic Four into the MCU for the first time, after the Fox acquisition returned the rights to Marvel. Set in a retro-futuristic alternate universe (Earth-828), it stars **Pedro Pascal** (Reed Richards), **Vanessa Kirby** (Sue Storm), **Joseph Quinn** (Johnny Storm), and **Ebon Moss-Bachrach** (Ben Grimm), facing **Galactus** and the **Silver Surfer**.",
+              "vector_score": 0.6602,
+              "vector_rank": 4,
+              "score": 0.6602
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:80",
+              "chunk_id": "marvel_cinematic_universe_phases.md:80",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "*Secret Invasion*, the second season of *Loki*, *Echo*, *Agatha All Along*, *Daredevil: Born Again*, and *Ironheart*.\n\n*Quantumania* introduced Kang the Conqueror as the saga's intended main villain. In December 2023, however, Marvel dismissed **Jonathan Majors** after he was found guilty of assault and harassment, forcing a change of plans. *The Marvels* became the lowest-grossing film in MCU history, with about $206 million worldwide.",
+              "vector_score": 0.6443,
+              "vector_rank": 5,
+              "score": 0.6443
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:82",
+              "chunk_id": "marvel_cinematic_universe_phases.md:82",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "Mackie) as Captain America, with Harrison Ford as Thaddeus Ross, who transforms into the Red Hulk. ***Thunderbolts\\**** followed a team of antiheroes led by Yelena Belova (Florence Pugh); the asterisk in its title was revealed at the end to stand for the team's new name, **\"The New Avengers.\"**\n\n---\n\n## 7. Phase Six (2025–2027): The End of the Multiverse Saga\n\nPhase Six concludes the Multiverse Saga with two Avengers films directed by the Russo brothers.",
+              "vector_score": 0.6334,
+              "vector_rank": 6,
+              "score": 0.6334
+            }
+          ],
+          "rerank_enabled": false,
+          "timings_ms": {
+            "embed": 270.21,
+            "retrieve": 37.87,
+            "rerank": 0.0,
+            "generate": 4981.85
+          }
+        },
+        "rerank": {
+          "answer": "Marvel replaced the film after dismissing Jonathan Majors, the actor who played Kang, in December 2023. Robert Downey Jr. plays the new villain, Victor von Doom (Doctor Doom).",
+          "sources": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:85",
+              "chunk_id": "marvel_cinematic_universe_phases.md:85",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "**Joseph Quinn** (Johnny Storm), and **Ebon Moss-Bachrach** (Ben Grimm), facing **Galactus** and the **Silver Surfer**.\n\n***Avengers: Doomsday*** replaced the planned *Avengers: The Kang Dynasty*. Marvel dropped Kang as its main villain after dismissing **Jonathan Majors**, the actor who played him, in December 2023. At San Diego Comic-Con in **July 2024**, Marvel announced *Doomsday* with **Robert Downey Jr.** as the new villain, **Victor von Doom (Doctor Doom)**.",
+              "vector_score": 0.8163,
+              "vector_rank": 1,
+              "score": 0.7956,
+              "lexical_overlap": 0.7333,
+              "rerank_score": 0.7956,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:86",
+              "chunk_id": "marvel_cinematic_universe_phases.md:86",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "2024**, Marvel announced *Doomsday* with **Robert Downey Jr.** as the new villain, **Victor von Doom (Doctor Doom)**.\n\n*Avengers: Doomsday* is directed by the Russo brothers and brings together the Avengers, the New Avengers, the Fantastic Four, and characters from Fox's X-Men films.\n\n***Avengers: Secret Wars***, scheduled for December 2027, is planned as the conclusion of the Multiverse Saga, named after the 1984 and 2015 Marvel Comics crossover events.\n\n---\n\n## 8. Legacy and Influence",
+              "vector_score": 0.7332,
+              "vector_rank": 2,
+              "score": 0.6832,
+              "lexical_overlap": 0.5333,
+              "rerank_score": 0.6832,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:83",
+              "chunk_id": "marvel_cinematic_universe_phases.md:83",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "of the Multiverse Saga\n\nPhase Six concludes the Multiverse Saga with two Avengers films directed by the Russo brothers.\n\n| Film | U.S. release |\n|---|---|\n| *The Fantastic Four: First Steps* | July 25, 2025 |\n| *Spider-Man: Brand New Day* | July 31, 2026 |\n| *Avengers: Doomsday* | December 18, 2026 |\n| *Avengers: Secret Wars* | December 17, 2027 (scheduled) |",
+              "vector_score": 0.6806,
+              "vector_rank": 3,
+              "score": 0.5938,
+              "lexical_overlap": 0.3333,
+              "rerank_score": 0.5938,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:85",
+              "chunk_id": "marvel_cinematic_universe_phases.md:85",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "**Joseph Quinn** (Johnny Storm), and **Ebon Moss-Bachrach** (Ben Grimm), facing **Galactus** and the **Silver Surfer**.\n\n***Avengers: Doomsday*** replaced the planned *Avengers: The Kang Dynasty*. Marvel dropped Kang as its main villain after dismissing **Jonathan Majors**, the actor who played him, in December 2023. At San Diego Comic-Con in **July 2024**, Marvel announced *Doomsday* with **Robert Downey Jr.** as the new villain, **Victor von Doom (Doctor Doom)**.",
+              "vector_score": 0.8163,
+              "vector_rank": 1,
+              "score": 0.8163
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:86",
+              "chunk_id": "marvel_cinematic_universe_phases.md:86",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "2024**, Marvel announced *Doomsday* with **Robert Downey Jr.** as the new villain, **Victor von Doom (Doctor Doom)**.\n\n*Avengers: Doomsday* is directed by the Russo brothers and brings together the Avengers, the New Avengers, the Fantastic Four, and characters from Fox's X-Men films.\n\n***Avengers: Secret Wars***, scheduled for December 2027, is planned as the conclusion of the Multiverse Saga, named after the 1984 and 2015 Marvel Comics crossover events.\n\n---\n\n## 8. Legacy and Influence",
+              "vector_score": 0.7332,
+              "vector_rank": 2,
+              "score": 0.7332
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:83",
+              "chunk_id": "marvel_cinematic_universe_phases.md:83",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "of the Multiverse Saga\n\nPhase Six concludes the Multiverse Saga with two Avengers films directed by the Russo brothers.\n\n| Film | U.S. release |\n|---|---|\n| *The Fantastic Four: First Steps* | July 25, 2025 |\n| *Spider-Man: Brand New Day* | July 31, 2026 |\n| *Avengers: Doomsday* | December 18, 2026 |\n| *Avengers: Secret Wars* | December 17, 2027 (scheduled) |",
+              "vector_score": 0.6806,
+              "vector_rank": 3,
+              "score": 0.6806
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:84",
+              "chunk_id": "marvel_cinematic_universe_phases.md:84",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "July 31, 2026 |\n| *Avengers: Doomsday* | December 18, 2026 |\n| *Avengers: Secret Wars* | December 17, 2027 (scheduled) |\n\n***The Fantastic Four: First Steps*** brought the Fantastic Four into the MCU for the first time, after the Fox acquisition returned the rights to Marvel. Set in a retro-futuristic alternate universe (Earth-828), it stars **Pedro Pascal** (Reed Richards), **Vanessa Kirby** (Sue Storm), **Joseph Quinn** (Johnny Storm), and **Ebon Moss-Bachrach** (Ben Grimm), facing **Galactus** and the **Silver Surfer**.",
+              "vector_score": 0.6607,
+              "vector_rank": 4,
+              "score": 0.6607
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:80",
+              "chunk_id": "marvel_cinematic_universe_phases.md:80",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "*Secret Invasion*, the second season of *Loki*, *Echo*, *Agatha All Along*, *Daredevil: Born Again*, and *Ironheart*.\n\n*Quantumania* introduced Kang the Conqueror as the saga's intended main villain. In December 2023, however, Marvel dismissed **Jonathan Majors** after he was found guilty of assault and harassment, forcing a change of plans. *The Marvels* became the lowest-grossing film in MCU history, with about $206 million worldwide.",
+              "vector_score": 0.6452,
+              "vector_rank": 5,
+              "score": 0.6452
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:82",
+              "chunk_id": "marvel_cinematic_universe_phases.md:82",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "Mackie) as Captain America, with Harrison Ford as Thaddeus Ross, who transforms into the Red Hulk. ***Thunderbolts\\**** followed a team of antiheroes led by Yelena Belova (Florence Pugh); the asterisk in its title was revealed at the end to stand for the team's new name, **\"The New Avengers.\"**\n\n---\n\n## 7. Phase Six (2025–2027): The End of the Multiverse Saga\n\nPhase Six concludes the Multiverse Saga with two Avengers films directed by the Russo brothers.",
+              "vector_score": 0.6346,
+              "vector_rank": 6,
+              "score": 0.6346
+            }
+          ],
+          "rerank_enabled": true,
+          "timings_ms": {
+            "embed": 285.56,
+            "retrieve": 35.39,
+            "rerank": 0.14,
+            "generate": 510.55
+          }
+        }
+      }
+    },
+    {
+      "id": "q16",
+      "question": "How does the Infinity Saga differ from the Multiverse Saga?",
+      "category": "conceptual",
+      "source": "marvel_cinematic_universe_phases.md",
+      "responses": {
+        "vector": {
+          "answer": "The Infinity Saga consists of Phases One, Two, and Three (2008–2019) and is built around the six Infinity Stones and the villain Thanos. The Multiverse Saga consists of Phases Four, Five, and Six (2021–2027) and is built around alternate realities and the multiverse.",
+          "sources": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:75",
+              "chunk_id": "marvel_cinematic_universe_phases.md:75",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "**Multiverse Saga**. It was also the first phase to include **Disney+ streaming series** as part of the main continuity.\n\n**Films:** *Black Widow* (July 2021), *Shang-Chi and the Legend of the Ten Rings* (September 2021), *Eternals* (November 2021), *Spider-Man: No Way Home* (December 2021), *Doctor Strange in the Multiverse of Madness* (May 2022), *Thor: Love and Thunder* (July 2022), and *Black Panther: Wakanda Forever* (November 2022).",
+              "vector_score": 0.7644,
+              "vector_rank": 1,
+              "score": 0.7644,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7644,
+              "rerank_rank": 1,
+              "rank_delta": 0
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:87",
+              "chunk_id": "marvel_cinematic_universe_phases.md:87",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "of the Multiverse Saga, named after the 1984 and 2015 Marvel Comics crossover events.\n\n---\n\n## 8. Legacy and Influence\n\nThe MCU changed how Hollywood makes blockbusters. Its success led other studios to attempt their own shared universes, with mixed results, and established the long-term franchise plan, the post-credits teaser, and the crossover event film as industry norms. It also faced criticism: of a repetitive formula, of the volume of content in the Disney+ era (sometimes called \"superhero fatigue\"), and of the working conditions of the visual effects artists behind its tight release",
+              "vector_score": 0.7457,
+              "vector_rank": 2,
+              "score": 0.7457,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7457,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:60",
+              "chunk_id": "marvel_cinematic_universe_phases.md:60",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "shared continuity: characters, events, and plot threads carry over between films, culminating in large crossover \"event\" movies.\n\nMarvel Studios organizes its releases into **Phases**, which are grouped into larger **Sagas**:\n* **The Infinity Saga:** Phases One, Two, and Three (2008–2019), built around the six Infinity Stones and the villain Thanos.\n* **The Multiverse Saga:** Phases Four, Five, and Six (2021–2027), built around alternate realities and the multiverse.\n\n---\n\n## 1. Origins: Marvel Studios and the Shared Universe Idea",
+              "vector_score": 0.7434,
+              "vector_rank": 3,
+              "score": 0.7434,
+              "lexical_overlap": 0.0,
+              "rerank_score": 0.7434,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:75",
+              "chunk_id": "marvel_cinematic_universe_phases.md:75",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "**Multiverse Saga**. It was also the first phase to include **Disney+ streaming series** as part of the main continuity.\n\n**Films:** *Black Widow* (July 2021), *Shang-Chi and the Legend of the Ten Rings* (September 2021), *Eternals* (November 2021), *Spider-Man: No Way Home* (December 2021), *Doctor Strange in the Multiverse of Madness* (May 2022), *Thor: Love and Thunder* (July 2022), and *Black Panther: Wakanda Forever* (November 2022).",
+              "vector_score": 0.7644,
+              "vector_rank": 1,
+              "score": 0.7644
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:87",
+              "chunk_id": "marvel_cinematic_universe_phases.md:87",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "of the Multiverse Saga, named after the 1984 and 2015 Marvel Comics crossover events.\n\n---\n\n## 8. Legacy and Influence\n\nThe MCU changed how Hollywood makes blockbusters. Its success led other studios to attempt their own shared universes, with mixed results, and established the long-term franchise plan, the post-credits teaser, and the crossover event film as industry norms. It also faced criticism: of a repetitive formula, of the volume of content in the Disney+ era (sometimes called \"superhero fatigue\"), and of the working conditions of the visual effects artists behind its tight release",
+              "vector_score": 0.7457,
+              "vector_rank": 2,
+              "score": 0.7457
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:60",
+              "chunk_id": "marvel_cinematic_universe_phases.md:60",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "shared continuity: characters, events, and plot threads carry over between films, culminating in large crossover \"event\" movies.\n\nMarvel Studios organizes its releases into **Phases**, which are grouped into larger **Sagas**:\n* **The Infinity Saga:** Phases One, Two, and Three (2008–2019), built around the six Infinity Stones and the villain Thanos.\n* **The Multiverse Saga:** Phases Four, Five, and Six (2021–2027), built around alternate realities and the multiverse.\n\n---\n\n## 1. Origins: Marvel Studios and the Shared Universe Idea",
+              "vector_score": 0.7434,
+              "vector_rank": 3,
+              "score": 0.7434
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:74",
+              "chunk_id": "marvel_cinematic_universe_phases.md:74",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "and Steve Rogers passed the Captain America shield to Sam Wilson. *Endgame* grossed about **$2.8 billion** and was briefly the highest-grossing film of all time. *Spider-Man: Far From Home* served as the epilogue to the Infinity Saga.\n\n---\n\n## 5. Phase Four (2021–2022): Into the Multiverse and onto Disney+\n\nAfter a gap caused partly by the COVID-19 pandemic, Phase Four opened the **Multiverse Saga**. It was also the first phase to include **Disney+ streaming series** as part of the main continuity.",
+              "vector_score": 0.7276,
+              "vector_rank": 4,
+              "score": 0.7276
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:83",
+              "chunk_id": "marvel_cinematic_universe_phases.md:83",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "of the Multiverse Saga\n\nPhase Six concludes the Multiverse Saga with two Avengers films directed by the Russo brothers.\n\n| Film | U.S. release |\n|---|---|\n| *The Fantastic Four: First Steps* | July 25, 2025 |\n| *Spider-Man: Brand New Day* | July 31, 2026 |\n| *Avengers: Doomsday* | December 18, 2026 |\n| *Avengers: Secret Wars* | December 17, 2027 (scheduled) |",
+              "vector_score": 0.7094,
+              "vector_rank": 5,
+              "score": 0.7094
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:88",
+              "chunk_id": "marvel_cinematic_universe_phases.md:88",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "called \"superhero fatigue\"), and of the working conditions of the visual effects artists behind its tight release schedules. Marvel Studios responded from 2024 onward by reducing the number of films and series released per year, focusing on quality over quantity as it builds toward the end of the Multiverse Saga.",
+              "vector_score": 0.6985,
+              "vector_rank": 6,
+              "score": 0.6985
+            }
+          ],
+          "rerank_enabled": false,
+          "timings_ms": {
+            "embed": 287.01,
+            "retrieve": 36.54,
+            "rerank": 0.0,
+            "generate": 5129.34
+          }
+        },
+        "rerank": {
+          "answer": "The Infinity Saga (Phases One, Two, and Three, spanning 2008–2019) is built around the six Infinity Stones and the villain Thanos. The Multiverse Saga (Phases Four, Five, and Six, spanning 2021–2027) is built around alternate realities and the multiverse.",
+          "sources": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:74",
+              "chunk_id": "marvel_cinematic_universe_phases.md:74",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "and Steve Rogers passed the Captain America shield to Sam Wilson. *Endgame* grossed about **$2.8 billion** and was briefly the highest-grossing film of all time. *Spider-Man: Far From Home* served as the epilogue to the Infinity Saga.\n\n---\n\n## 5. Phase Four (2021–2022): Into the Multiverse and onto Disney+\n\nAfter a gap caused partly by the COVID-19 pandemic, Phase Four opened the **Multiverse Saga**. It was also the first phase to include **Disney+ streaming series** as part of the main continuity.",
+              "vector_score": 0.7264,
+              "vector_rank": 4,
+              "score": 0.7011,
+              "lexical_overlap": 0.625,
+              "rerank_score": 0.7011,
+              "rerank_rank": 1,
+              "rank_delta": 3
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:87",
+              "chunk_id": "marvel_cinematic_universe_phases.md:87",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "of the Multiverse Saga, named after the 1984 and 2015 Marvel Comics crossover events.\n\n---\n\n## 8. Legacy and Influence\n\nThe MCU changed how Hollywood makes blockbusters. Its success led other studios to attempt their own shared universes, with mixed results, and established the long-term franchise plan, the post-credits teaser, and the crossover event film as industry norms. It also faced criticism: of a repetitive formula, of the volume of content in the Disney+ era (sometimes called \"superhero fatigue\"), and of the working conditions of the visual effects artists behind its tight release",
+              "vector_score": 0.7462,
+              "vector_rank": 2,
+              "score": 0.6846,
+              "lexical_overlap": 0.5,
+              "rerank_score": 0.6846,
+              "rerank_rank": 2,
+              "rank_delta": 0
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:60",
+              "chunk_id": "marvel_cinematic_universe_phases.md:60",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "shared continuity: characters, events, and plot threads carry over between films, culminating in large crossover \"event\" movies.\n\nMarvel Studios organizes its releases into **Phases**, which are grouped into larger **Sagas**:\n* **The Infinity Saga:** Phases One, Two, and Three (2008–2019), built around the six Infinity Stones and the villain Thanos.\n* **The Multiverse Saga:** Phases Four, Five, and Six (2021–2027), built around alternate realities and the multiverse.\n\n---\n\n## 1. Origins: Marvel Studios and the Shared Universe Idea",
+              "vector_score": 0.7442,
+              "vector_rank": 3,
+              "score": 0.6831,
+              "lexical_overlap": 0.5,
+              "rerank_score": 0.6831,
+              "rerank_rank": 3,
+              "rank_delta": 0
+            }
+          ],
+          "candidates": [
+            {
+              "id": "marvel_cinematic_universe_phases.md:75",
+              "chunk_id": "marvel_cinematic_universe_phases.md:75",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "**Multiverse Saga**. It was also the first phase to include **Disney+ streaming series** as part of the main continuity.\n\n**Films:** *Black Widow* (July 2021), *Shang-Chi and the Legend of the Ten Rings* (September 2021), *Eternals* (November 2021), *Spider-Man: No Way Home* (December 2021), *Doctor Strange in the Multiverse of Madness* (May 2022), *Thor: Love and Thunder* (July 2022), and *Black Panther: Wakanda Forever* (November 2022).",
+              "vector_score": 0.7633,
+              "vector_rank": 1,
+              "score": 0.7633
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:87",
+              "chunk_id": "marvel_cinematic_universe_phases.md:87",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "of the Multiverse Saga, named after the 1984 and 2015 Marvel Comics crossover events.\n\n---\n\n## 8. Legacy and Influence\n\nThe MCU changed how Hollywood makes blockbusters. Its success led other studios to attempt their own shared universes, with mixed results, and established the long-term franchise plan, the post-credits teaser, and the crossover event film as industry norms. It also faced criticism: of a repetitive formula, of the volume of content in the Disney+ era (sometimes called \"superhero fatigue\"), and of the working conditions of the visual effects artists behind its tight release",
+              "vector_score": 0.7462,
+              "vector_rank": 2,
+              "score": 0.7462
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:60",
+              "chunk_id": "marvel_cinematic_universe_phases.md:60",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "shared continuity: characters, events, and plot threads carry over between films, culminating in large crossover \"event\" movies.\n\nMarvel Studios organizes its releases into **Phases**, which are grouped into larger **Sagas**:\n* **The Infinity Saga:** Phases One, Two, and Three (2008–2019), built around the six Infinity Stones and the villain Thanos.\n* **The Multiverse Saga:** Phases Four, Five, and Six (2021–2027), built around alternate realities and the multiverse.\n\n---\n\n## 1. Origins: Marvel Studios and the Shared Universe Idea",
+              "vector_score": 0.7442,
+              "vector_rank": 3,
+              "score": 0.7442
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:74",
+              "chunk_id": "marvel_cinematic_universe_phases.md:74",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "and Steve Rogers passed the Captain America shield to Sam Wilson. *Endgame* grossed about **$2.8 billion** and was briefly the highest-grossing film of all time. *Spider-Man: Far From Home* served as the epilogue to the Infinity Saga.\n\n---\n\n## 5. Phase Four (2021–2022): Into the Multiverse and onto Disney+\n\nAfter a gap caused partly by the COVID-19 pandemic, Phase Four opened the **Multiverse Saga**. It was also the first phase to include **Disney+ streaming series** as part of the main continuity.",
+              "vector_score": 0.7264,
+              "vector_rank": 4,
+              "score": 0.7264
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:83",
+              "chunk_id": "marvel_cinematic_universe_phases.md:83",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "of the Multiverse Saga\n\nPhase Six concludes the Multiverse Saga with two Avengers films directed by the Russo brothers.\n\n| Film | U.S. release |\n|---|---|\n| *The Fantastic Four: First Steps* | July 25, 2025 |\n| *Spider-Man: Brand New Day* | July 31, 2026 |\n| *Avengers: Doomsday* | December 18, 2026 |\n| *Avengers: Secret Wars* | December 17, 2027 (scheduled) |",
+              "vector_score": 0.7098,
+              "vector_rank": 5,
+              "score": 0.7098
+            },
+            {
+              "id": "marvel_cinematic_universe_phases.md:88",
+              "chunk_id": "marvel_cinematic_universe_phases.md:88",
+              "source": "marvel_cinematic_universe_phases.md",
+              "source_type": "inline",
+              "source_id": "sample-mcu-phases",
+              "text": "called \"superhero fatigue\"), and of the working conditions of the visual effects artists behind its tight release schedules. Marvel Studios responded from 2024 onward by reducing the number of films and series released per year, focusing on quality over quantity as it builds toward the end of the Multiverse Saga.",
+              "vector_score": 0.6985,
+              "vector_rank": 6,
+              "score": 0.6985
+            }
+          ],
+          "rerank_enabled": true,
+          "timings_ms": {
+            "embed": 252.69,
+            "retrieve": 38.11,
+            "rerank": 0.15,
+            "generate": 605.1
+          }
+        }
+      }
+    }
+  ]
+}

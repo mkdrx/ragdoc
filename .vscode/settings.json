@@ -1,0 +1,7 @@
+{
+    "python.terminal.useEnvFile": true,
+    // StandardJS can't parse TypeScript (`import { type X }`, `!`), so it reports
+    // bogus "Parsing error" diagnostics. oxlint + tsc (`npm run lint`) cover web/.
+    "standard.enable": false,
+    "standard.enableGlobally": false
+}
