@@ -9,7 +9,7 @@ Built with **FastAPI**, **Google Gemini** (embeddings and generation), and a **R
 
 [![CI](https://github.com/mkdrx/ragdoc/actions/workflows/ci.yml/badge.svg)](https://github.com/mkdrx/ragdoc/actions/workflows/ci.yml)
 
-<!-- Live demo: add the Vercel URL here after deploying. -->
+Live demo: https://ragdoc-kohl.vercel.app/ 
 
 ![RAGDoc comparing Vector Only and Hybrid Rerank on the same question](docs/media/demo.gif)
 

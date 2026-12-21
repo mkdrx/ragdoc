@@ -435,8 +435,6 @@ export function App() {
                   <p className='helper-text'>
                     Click <strong>Add files</strong> to open your OS file picker
                     for <code>.md</code> or <code>.txt</code> (up to 200 KB).
-                    Files are uploaded to the backend vector store—not saved in
-                    browser localStorage.
                   </p>
 
                   <div className='row'>
