@@ -683,8 +683,17 @@ button:disabled {
 
 .source-text,
 .answer-text {
-  font-size: 15px;
+  margin: 0;
   line-height: 1.65;
+}
+
+/* Source chunks show the raw retrieved text, line breaks included. */
+.source-text {
+  white-space: pre-wrap;
+}
+
+.answer-text {
+  font-size: 15px;
 }
 
 /* Rendered Markdown in the answer (see Markdown.tsx). */
