@@ -143,14 +143,31 @@ code {
   letter-spacing: -0.02em;
 }
 
-/* Vercel-style triangle logomark */
-.brand-mark::before {
-  content: '';
-  width: 0;
-  height: 0;
-  border-left: 9px solid transparent;
-  border-right: 9px solid transparent;
-  border-bottom: 16px solid var(--text);
+/* Retro pixel magnifying-glass logomark */
+.brand-logo {
+  flex: none;
+  /* 16px = 1:1 with the 16x16 pixel grid; nudge and margin keep it on whole
+     pixels and in the 18px slot so the wordmark stays put. */
+  position: relative;
+  top: 0.5px;
+  margin: 0 1px;
+}
+
+.brand-logo-ring {
+  fill: var(--text);
+}
+
+.brand-logo-handle {
+  fill: var(--muted);
+}
+
+.brand-logo-glass {
+  fill: var(--accent);
+  fill-opacity: 0.35;
+}
+
+.brand-logo-glint {
+  fill: #fff;
 }
 
 .brand-sub {

@@ -5,6 +5,7 @@ import {
   useState,
   type ChangeEvent
 } from 'react'
+import { BrandMark } from './BrandMark'
 import {
   DEMO_MODE,
   askRag,
@@ -277,7 +278,10 @@ export function App() {
     <div className='app-shell'>
       <header className='top-bar'>
         <div className='brand'>
-          <span className='brand-mark'>RAGDoc</span>
+          <span className='brand-mark'>
+            <BrandMark />
+            RAGDoc
+          </span>
           <span className='brand-sub'>
             RAG Retrieval &amp; Rerank Workbench
           </span>
