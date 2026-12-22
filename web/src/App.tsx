@@ -6,6 +6,7 @@ import {
   type ChangeEvent
 } from 'react'
 import { BrandMark } from './BrandMark'
+import { Markdown } from './Markdown'
 import {
   DEMO_MODE,
   askRag,
@@ -56,6 +57,22 @@ function groupBySource(questions: DemoQuestion[]) {
   return [...groups]
 }
 
+// (Re)start a CSS animation class on an element. Removing the class and
+// forcing a reflow lets it replay even if it is already applied. One-shot
+// classes are removed when the animation ends; `keep` leaves the class on so
+// its end state (e.g. the answer card's steady glow) stays.
+function flash(el: HTMLElement | null, className = 'flash', keep = false) {
+  if (!el) return
+  el.classList.remove(className)
+  void el.offsetWidth
+  el.classList.add(className)
+  if (!keep) {
+    el.addEventListener('animationend', () => el.classList.remove(className), {
+      once: true
+    })
+  }
+}
+
 export function App() {
   const [section, setSection] = useState<NavSection>('check')
   const [docsState, setDocsState] = useState<DocumentsResponse | null>(null)
@@ -68,9 +85,51 @@ export function App() {
   const fileInputRef = useRef<HTMLInputElement | null>(null)
 
   const [question, setQuestion] = useState('')
+  const questionInputRef = useRef<HTMLTextAreaElement | null>(null)
   const [rerankMode, setRerankMode] = useState<boolean>(true)
   const [ragResult, setRagResult] = useState<RagResponse | null>(null)
+  const answerCardRef = useRef<HTMLDivElement | null>(null)
   const [ragLoading, setRagLoading] = useState(false)
+
+  // When an answer arrives, bring it into view, then pulse it once the
+  // scroll settles so the eye lands on it; the pulse settles into a steady
+  // glow that stays while the answer is shown.
+  useEffect(() => {
+    const el = answerCardRef.current
+    if (!ragResult || !el) return
+    const reduceMotion = window.matchMedia(
+      '(prefers-reduced-motion: reduce)'
+    ).matches
+    let done = false
+    const pulse = () => {
+      if (done) return
+      done = true
+      flash(el, 'arrived', true)
+    }
+    // Where scrollIntoView would land, clamped to the page's scroll range
+    // (scroll-margin-top on .answer-card clears the sticky top bar).
+    const margin = parseFloat(getComputedStyle(el).scrollMarginTop) || 0
+    const maxY = document.documentElement.scrollHeight - window.innerHeight
+    const targetY = Math.min(
+      Math.max(window.scrollY + el.getBoundingClientRect().top - margin, 0),
+      maxY
+    )
+    if (reduceMotion || Math.abs(targetY - window.scrollY) < 2) {
+      window.scrollTo({ top: targetY })
+      pulse()
+      return
+    }
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    // Pulse when the smooth scroll ends; the timer covers browsers without
+    // scrollend.
+    window.addEventListener('scrollend', pulse, { once: true })
+    const timer = window.setTimeout(pulse, 900)
+    return () => {
+      done = true
+      window.removeEventListener('scrollend', pulse)
+      window.clearTimeout(timer)
+    }
+  }, [ragResult])
 
   const [selectedSource, setSelectedSource] = useState<string>('')
   const [deleteResult, setDeleteResult] =
@@ -513,6 +572,7 @@ export function App() {
                                     onClick={() => {
                                       setQuestion(q.question)
                                       setErrorMessage(null)
+                                      flash(questionInputRef.current)
                                     }}
                                   >
                                     <span>{q.question}</span>
@@ -534,6 +594,7 @@ export function App() {
                     )}
                     <textarea
                       id='rag-question'
+                      ref={questionInputRef}
                       className='chat-input'
                       rows={3}
                       placeholder={
@@ -599,16 +660,19 @@ export function App() {
 
                   {ragResult && (
                     <>
-                      <div className='card stack'>
+                      <div
+                        className='card stack answer-card'
+                        ref={answerCardRef}
+                      >
                         <div className='card-header'>
                           <span>Answer</span>
-                          <span className='pill'>
+                          <span className='pill pill-accent'>
                             {ragResult.rerank_enabled
                               ? 'rerank: on'
                               : 'rerank: off'}
                           </span>
                         </div>
-                        <p className='answer-text'>{ragResult.answer}</p>
+                        <Markdown className='answer-text' text={ragResult.answer} />
                         <div className='timings-strip'>
                           <span>embed: {ragResult.timings_ms.embed} ms</span>
                           <span>

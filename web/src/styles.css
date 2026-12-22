@@ -444,6 +444,47 @@ button:disabled {
   line-height: 1.55;
 }
 
+/* One-shot accent pulse (see flash() in App.tsx): border + soft glow hold
+   briefly, then fade back to the element's own styles. */
+.flash {
+  animation: flash-pulse 1000ms ease-out;
+}
+
+@keyframes flash-pulse {
+  0%,
+  25% {
+    border-color: var(--accent);
+    box-shadow:
+      0 0 0 1px var(--accent-border),
+      0 0 18px -2px rgba(82, 168, 255, 0.45);
+  }
+}
+
+/* Clear the sticky top bar when scrolled into view. */
+.answer-card {
+  scroll-margin-top: 80px;
+}
+
+/* Answer arrival: the same bright pulse as .flash, settling into a steady
+   glow (matching the demo banner's) that stays while the answer is shown. */
+.answer-card.arrived {
+  animation: answer-arrive 1000ms ease-out forwards;
+}
+
+@keyframes answer-arrive {
+  0%,
+  25% {
+    border-color: var(--accent);
+    box-shadow:
+      0 0 0 1px var(--accent-border),
+      0 0 18px -2px rgba(82, 168, 255, 0.45);
+  }
+  100% {
+    border-color: var(--accent-border);
+    box-shadow: 0 0 28px -10px rgba(82, 168, 255, 0.45);
+  }
+}
+
 .chat-input::placeholder {
   color: var(--faint);
 }
@@ -642,13 +683,43 @@ button:disabled {
 
 .source-text,
 .answer-text {
-  margin: 0;
+  font-size: 15px;
   line-height: 1.65;
-  white-space: pre-wrap;
 }
 
-.answer-text {
-  font-size: 15px;
+/* Rendered Markdown in the answer (see Markdown.tsx). */
+.answer-text > * {
+  margin: 0;
+}
+
+.answer-text > * + * {
+  margin-top: 10px;
+}
+
+.answer-text ul,
+.answer-text ol {
+  padding-left: 22px;
+}
+
+.answer-text li + li {
+  margin-top: 4px;
+}
+
+.answer-text li::marker {
+  color: var(--faint);
+}
+
+.answer-text strong {
+  font-weight: 600;
+}
+
+.answer-text code {
+  padding: 1px 5px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--panel-hover);
+  font-family: var(--mono);
+  font-size: 0.88em;
 }
 
 .source-text {
