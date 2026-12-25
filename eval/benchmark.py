@@ -207,6 +207,33 @@ def build_report(
             f"{s.mrr():.3f} | {s.source_accuracy():.2f} |"
         )
 
+    wordings = sorted({q["wording"] for q in questions if q.get("wording")})
+    if wordings:
+        lines += [
+            "",
+            (
+                "By question wording (`direct` reuses the document's terms, "
+                "`paraphrase` avoids them):"
+            ),
+            "",
+            "| Wording | Questions | Strategy | Hit@1 | Hit@3 | MRR |",
+            "| --- | --- | --- | --- | --- | --- |",
+        ]
+    for wording in wordings:
+        for name in STRATEGIES:
+            subset = StrategyStats(
+                ranks=[
+                    ranks[name]
+                    for item, ranks in zip(questions, per_question)
+                    if item.get("wording") == wording
+                ]
+            )
+            lines.append(
+                f"| {wording} | {len(subset.ranks)} | {STRATEGY_LABELS[name]} | "
+                f"{subset.hit_at(1):.2f} | {subset.hit_at(3):.2f} | "
+                f"{subset.mrr():.3f} |"
+            )
+
     lines += [
         "",
         "First relevant rank per question (lower is better, `-` = not in candidates):",

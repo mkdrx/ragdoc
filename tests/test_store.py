@@ -200,7 +200,7 @@ def test_load_infers_missing_source_metadata(index_path) -> None:
         json.dumps(
             [
                 {"id": "a", "source": "gdrive:123", "text": "x", "embedding": [1.0]},
-                {"id": "b", "source": "notes.md", "text": "y", "embedding": [1.0]},
+                {"id": "b", "source": "guide.md", "text": "y", "embedding": [1.0]},
             ]
         ),
         encoding="utf-8",
@@ -209,7 +209,7 @@ def test_load_infers_missing_source_metadata(index_path) -> None:
     store = LocalVectorStore(index_path)
 
     assert [r["source_type"] for r in store.records] == ["google_drive", "local"]
-    assert store.records[1]["source_id"] == "notes.md"
+    assert store.records[1]["source_id"] == "guide.md"
 
 
 # ------------------------------------------------------------ quota retries

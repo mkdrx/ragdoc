@@ -2,61 +2,67 @@
   {
     "id": "q1",
     "category": "factual",
-    "question": "Why must we split documents into smaller chunks before embedding them in RAG?",
-    "expected_source": "notes.md",
+    "wording": "direct",
+    "question": "How large was the reparations bill imposed on Germany, in gold marks?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
     "expected_keywords": [
-      "context window",
-      "limit",
-      "embed"
+      "132 billion",
+      "gold marks",
+      "hyperinflation"
     ]
   },
   {
     "id": "q2",
     "category": "factual",
-    "question": "What does RLHF use instead of having human labelers write brand-new answers from scratch?",
-    "expected_source": "notes.md",
+    "wording": "direct",
+    "question": "How many men was the Reichswehr limited to under the military restrictions?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
     "expected_keywords": [
-      "comparison",
-      "human feedback",
-      "eas"
+      "100,000",
+      "conscription",
+      "reichswehr"
     ]
   },
   {
     "id": "q3",
-    "category": "multi_part",
-    "question": "How do Multi-Query and Query Decomposition differ in how they transform a question?",
-    "expected_source": "notes.md",
+    "category": "conceptual",
+    "wording": "direct",
+    "question": "What was the Polish Corridor and what did it separate?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
     "expected_keywords": [
-      "perspectives",
-      "rewrit",
-      "sub-question"
+      "polish corridor",
+      "east prussia",
+      "baltic"
     ]
   },
   {
     "id": "q4",
     "category": "multi_part",
-    "question": "In HyDE, what does the LLM generate first, and why are the retrieved real documents used instead of that generated passage for the final answer?",
-    "expected_source": "notes.md",
+    "wording": "direct",
+    "question": "What were the structural flaws of the League of Nations?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
     "expected_keywords": [
-      "hypothetical",
-      "embed",
-      "hallucinat"
+      "never joined",
+      "standing army",
+      "sanctions"
     ]
   },
   {
     "id": "q5",
-    "category": "conceptual",
-    "question": "How does Stage 2 fine-tuning change the training dataset and goal compared to Stage 1 pre-training?",
-    "expected_source": "notes.md",
+    "category": "factual",
+    "wording": "direct",
+    "question": "What did the Mukden Incident lead to?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
     "expected_keywords": [
-      "fewer",
-      "quality",
-      "assistant"
+      "mukden",
+      "manchuria",
+      "manchukuo"
     ]
   },
   {
     "id": "q6",
     "category": "factual",
+    "wording": "direct",
     "question": "What did Article 231 of the Treaty of Versailles require Germany to accept?",
     "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
     "expected_keywords": [
@@ -68,6 +74,7 @@
   {
     "id": "q7",
     "category": "factual",
+    "wording": "direct",
     "question": "What was the secret protocol of the Molotov-Ribbentrop Pact?",
     "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
     "expected_keywords": [
@@ -79,6 +86,7 @@
   {
     "id": "q8",
     "category": "multi_part",
+    "wording": "direct",
     "question": "How did the Great Depression affect resource-poor nations like Germany, Italy, and Japan?",
     "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
     "expected_keywords": [
@@ -90,6 +98,7 @@
   {
     "id": "q9",
     "category": "multi_part",
+    "wording": "direct",
     "question": "What happened at the Munich Conference in September 1938, and how did Hitler break it six months later?",
     "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
     "expected_keywords": [
@@ -101,6 +110,7 @@
   {
     "id": "q10",
     "category": "conceptual",
+    "wording": "direct",
     "question": "Why did Britain and France initially pursue a policy of appeasement toward Nazi Germany?",
     "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
     "expected_keywords": [
@@ -112,6 +122,7 @@
   {
     "id": "q11",
     "category": "factual",
+    "wording": "direct",
     "question": "How long can visa-exempt travelers stay in the Schengen Area?",
     "expected_source": "tourism_in_europe.md",
     "expected_keywords": [
@@ -123,6 +134,7 @@
   {
     "id": "q12",
     "category": "factual",
+    "wording": "direct",
     "question": "What fee did Venice introduce for day-trippers, and when?",
     "expected_source": "tourism_in_europe.md",
     "expected_keywords": [
@@ -134,6 +146,7 @@
   {
     "id": "q13",
     "category": "multi_part",
+    "wording": "direct",
     "question": "Which measures have Barcelona and Amsterdam taken against overtourism?",
     "expected_source": "tourism_in_europe.md",
     "expected_keywords": [
@@ -145,6 +158,7 @@
   {
     "id": "q14",
     "category": "factual",
+    "wording": "direct",
     "question": "Which film started the Marvel Cinematic Universe, and who starred in it?",
     "expected_source": "marvel_cinematic_universe_phases.md",
     "expected_keywords": [
@@ -156,6 +170,7 @@
   {
     "id": "q15",
     "category": "multi_part",
+    "wording": "direct",
     "question": "Why did Marvel replace Avengers: The Kang Dynasty with Avengers: Doomsday, and who plays the new villain?",
     "expected_source": "marvel_cinematic_universe_phases.md",
     "expected_keywords": [
@@ -167,12 +182,721 @@
   {
     "id": "q16",
     "category": "conceptual",
+    "wording": "direct",
     "question": "How does the Infinity Saga differ from the Multiverse Saga?",
     "expected_source": "marvel_cinematic_universe_phases.md",
     "expected_keywords": [
       "infinity stones",
       "thanos",
       "multiverse"
+    ]
+  },
+  {
+    "id": "q17",
+    "category": "conceptual",
+    "wording": "direct",
+    "question": "What did Lebensraum mean in Nazi ideology?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "living space",
+      "eastern europe",
+      "aryan"
+    ]
+  },
+  {
+    "id": "q18",
+    "category": "factual",
+    "wording": "direct",
+    "question": "What happened in the Anschluss of March 1938?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "annexed austria",
+      "german-speaking",
+      "anschluss"
+    ]
+  },
+  {
+    "id": "q19",
+    "category": "factual",
+    "wording": "direct",
+    "question": "When did Britain and France declare war on Germany?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "september 3, 1939",
+      "declared war",
+      "treaty obligations"
+    ]
+  },
+  {
+    "id": "q20",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "Why did Italians feel cheated even though they had been on the winning side?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "mutilated victory",
+      "orlando",
+      "dalmatian"
+    ]
+  },
+  {
+    "id": "q21",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "How many people were out of work in Germany at the worst point of the economic slump?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "6 million",
+      "unemployment",
+      "workforce"
+    ]
+  },
+  {
+    "id": "q22",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "Which country's civil conflict let other powers try out new weapons and tactics?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "spanish civil war",
+      "franco",
+      "condor legion"
+    ]
+  },
+  {
+    "id": "q23",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "Which African nation did Italy attack to grow its empire?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "abyssinia",
+      "mussolini invaded",
+      "sanctions"
+    ]
+  },
+  {
+    "id": "q24",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "Why did Hitler make a deal with Stalin, his sworn enemy?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "two-front",
+      "non-aggression",
+      "archenemy"
+    ]
+  },
+  {
+    "id": "q25",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "What was Japan's supposedly liberating vision for Asia really about?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "co-prosperity",
+      "euphemism",
+      "western colonial"
+    ]
+  },
+  {
+    "id": "q26",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "How many people died in the conflict overall?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "70 to 85 million",
+      "fatalities",
+      "deadliest"
+    ]
+  },
+  {
+    "id": "q27",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "What fast attack style did the German army use against its eastern neighbour?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "blitzkrieg",
+      "armored",
+      "air support"
+    ]
+  },
+  {
+    "id": "q28",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "Why couldn't the international peacekeeping body stop aggressive countries?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "never joined",
+      "standing army",
+      "sanctions"
+    ]
+  },
+  {
+    "id": "q29",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "Which clash near Beijing started the all-out fighting between Japan and China?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "marco polo",
+      "full-scale invasion",
+      "nanjing"
+    ]
+  },
+  {
+    "id": "q30",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "What did London and Paris promise Warsaw in the spring of 1939?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "formal guarantee",
+      "polish independence",
+      "march 31"
+    ]
+  },
+  {
+    "id": "q31",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "How did Western leaders react when German soldiers moved back into the western border zone?",
+    "expected_source": "the_origins_and_outbreak_of_world_war_ii.md",
+    "expected_keywords": [
+      "rhineland",
+      "protests",
+      "no military action"
+    ]
+  },
+  {
+    "id": "q32",
+    "category": "factual",
+    "wording": "direct",
+    "question": "How many international arrivals does France get per year?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "100 million",
+      "most visited country",
+      "louvre"
+    ]
+  },
+  {
+    "id": "q33",
+    "category": "factual",
+    "wording": "direct",
+    "question": "How many international visitors did Spain pass in 2024?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "90 million",
+      "spain",
+      "sun-and-beach"
+    ]
+  },
+  {
+    "id": "q34",
+    "category": "factual",
+    "wording": "direct",
+    "question": "What share of EU GDP does tourism account for?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "10% of eu gdp",
+      "employment",
+      "indirect"
+    ]
+  },
+  {
+    "id": "q35",
+    "category": "factual",
+    "wording": "direct",
+    "question": "Which high-speed rail lines operate in France, Spain, Germany and Italy?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "tgv",
+      "frecciarossa",
+      "high-speed"
+    ]
+  },
+  {
+    "id": "q36",
+    "category": "conceptual",
+    "wording": "direct",
+    "question": "What is the difference between the Interrail and Eurail passes?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "interrail",
+      "eurail",
+      "non-residents"
+    ]
+  },
+  {
+    "id": "q37",
+    "category": "multi_part",
+    "wording": "direct",
+    "question": "Which countries make up the Schengen Area as of January 2025?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "29 countries",
+      "iceland",
+      "liechtenstein"
+    ]
+  },
+  {
+    "id": "q38",
+    "category": "conceptual",
+    "wording": "direct",
+    "question": "How does the Entry/Exit System replace passport stamping?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "passport stamping",
+      "fingerprints",
+      "facial image"
+    ]
+  },
+  {
+    "id": "q39",
+    "category": "multi_part",
+    "wording": "direct",
+    "question": "What is ETIAS and how long will the authorization be valid?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "etias",
+      "esta",
+      "three years"
+    ]
+  },
+  {
+    "id": "q40",
+    "category": "multi_part",
+    "wording": "direct",
+    "question": "What did Dubrovnik and the Acropolis do to limit visitors?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "dubrovnik",
+      "acropolis",
+      "timed entry"
+    ]
+  },
+  {
+    "id": "q41",
+    "category": "factual",
+    "wording": "direct",
+    "question": "How old is Strasbourg's Christmas market?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "strasbourg",
+      "1570",
+      "christmas markets"
+    ]
+  },
+  {
+    "id": "q42",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "When is the busiest time of year for holidaymakers on the continent?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "july and august",
+      "peak months",
+      "school holidays"
+    ]
+  },
+  {
+    "id": "q43",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "Why did cheap flights become so common across the continent?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "deregulation",
+      "low-cost airlines",
+      "ryanair"
+    ]
+  },
+  {
+    "id": "q44",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "Which train goes under the sea between England and the continent?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "eurostar",
+      "channel tunnel",
+      "1994"
+    ]
+  },
+  {
+    "id": "q45",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "Why are ski towns at lower heights worried about the future?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "snow cover",
+      "warmer winters",
+      "lower-altitude"
+    ]
+  },
+  {
+    "id": "q46",
+    "category": "multi_part",
+    "wording": "paraphrase",
+    "question": "Which popular holiday countries don't use the common currency?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "pound sterling",
+      "swiss franc",
+      "forint"
+    ]
+  },
+  {
+    "id": "q47",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "Which country was the latest to switch to the shared currency?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "croatia",
+      "20th country",
+      "january 2023"
+    ]
+  },
+  {
+    "id": "q48",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "Why are locals in Spanish cities angry about holidaymakers?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "protested",
+      "housing",
+      "rents"
+    ]
+  },
+  {
+    "id": "q49",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "How did the Dutch capital try to discourage rowdy party visitors?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "stay away",
+      "british men",
+      "cannabis"
+    ]
+  },
+  {
+    "id": "q50",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "When did France outlaw short plane trips because trains are quick enough?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "domestic flights",
+      "two and a half hours",
+      "short-haul"
+    ]
+  },
+  {
+    "id": "q51",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "How could hotter summers change where and when people go on vacation?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "heatwaves",
+      "northern europe",
+      "wildfires"
+    ]
+  },
+  {
+    "id": "q52",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "Why do tourism offices want people to visit in spring or fall?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "shoulder seasons",
+      "spring and autumn",
+      "evenly"
+    ]
+  },
+  {
+    "id": "q53",
+    "category": "multi_part",
+    "wording": "paraphrase",
+    "question": "What did the canal city do about giant ships and big guided groups?",
+    "expected_source": "tourism_in_europe.md",
+    "expected_keywords": [
+      "cruise ships",
+      "giudecca",
+      "25 people"
+    ]
+  },
+  {
+    "id": "q54",
+    "category": "multi_part",
+    "wording": "direct",
+    "question": "When did Disney acquire Marvel Entertainment and for how much?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "$4 billion",
+      "2009",
+      "walt disney"
+    ]
+  },
+  {
+    "id": "q55",
+    "category": "multi_part",
+    "wording": "direct",
+    "question": "Who directed The Avengers (2012) and how much did it gross?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "joss whedon",
+      "$1.5 billion",
+      "loki"
+    ]
+  },
+  {
+    "id": "q56",
+    "category": "conceptual",
+    "wording": "direct",
+    "question": "What did HYDRA do to S.H.I.E.L.D. in The Winter Soldier?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "hydra",
+      "infiltrated",
+      "collapse"
+    ]
+  },
+  {
+    "id": "q57",
+    "category": "conceptual",
+    "wording": "direct",
+    "question": "What were the Sokovia Accords in Captain America: Civil War?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "sokovia accords",
+      "united nations",
+      "regulate"
+    ]
+  },
+  {
+    "id": "q58",
+    "category": "factual",
+    "wording": "direct",
+    "question": "How many Oscars did Black Panther win?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "three oscars",
+      "best picture",
+      "ryan coogler"
+    ]
+  },
+  {
+    "id": "q59",
+    "category": "factual",
+    "wording": "direct",
+    "question": "What is the Time Variance Authority in Loki?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "time variance authority",
+      "kang",
+      "he who remains"
+    ]
+  },
+  {
+    "id": "q60",
+    "category": "factual",
+    "wording": "direct",
+    "question": "Which film is the highest-grossing R-rated film of all time?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "r-rated",
+      "deadpool",
+      "$1.3 billion"
+    ]
+  },
+  {
+    "id": "q61",
+    "category": "multi_part",
+    "wording": "direct",
+    "question": "Who plays the Fantastic Four in First Steps?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "pedro pascal",
+      "vanessa kirby",
+      "joseph quinn"
+    ]
+  },
+  {
+    "id": "q62",
+    "category": "factual",
+    "wording": "direct",
+    "question": "What does the asterisk in Thunderbolts* stand for?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "asterisk",
+      "new avengers",
+      "yelena"
+    ]
+  },
+  {
+    "id": "q63",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "Why did the studio begin with lesser-known heroes instead of its most famous ones?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "second-tier",
+      "licensed",
+      "x-men"
+    ]
+  },
+  {
+    "id": "q64",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "Who pushed for one connected world across all the movies?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "kevin feige",
+      "single connected universe",
+      "2007"
+    ]
+  },
+  {
+    "id": "q65",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "What happened when the big purple villain snapped his fingers?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "half of all life",
+      "blip",
+      "snap"
+    ]
+  },
+  {
+    "id": "q66",
+    "category": "multi_part",
+    "wording": "paraphrase",
+    "question": "How did the Avengers undo what Thanos did, and who died doing it?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "time heist",
+      "sacrificed",
+      "recover the stones"
+    ]
+  },
+  {
+    "id": "q67",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "Which movie did worst at the box office?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "lowest-grossing",
+      "$206 million",
+      "the marvels"
+    ]
+  },
+  {
+    "id": "q68",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "Which film brought back the earlier web-slinging actors?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "tobey maguire",
+      "andrew garfield",
+      "no way home"
+    ]
+  },
+  {
+    "id": "q69",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "Why was the actor behind the intended main bad guy let go?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "jonathan majors",
+      "assault",
+      "dismiss"
+    ]
+  },
+  {
+    "id": "q70",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "What do people complain about when it comes to these superhero movies?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "superhero fatigue",
+      "repetitive formula",
+      "visual effects"
+    ]
+  },
+  {
+    "id": "q71",
+    "category": "conceptual",
+    "wording": "paraphrase",
+    "question": "How has Marvel reacted to claims that it puts out too much?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "reducing the number",
+      "quality over quantity",
+      "2024 onward"
+    ]
+  },
+  {
+    "id": "q72",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "What little scenes after the movie ends became a trademark?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "post-credits",
+      "signature",
+      "teasers"
+    ]
+  },
+  {
+    "id": "q73",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "Who took over the shield after Steve Rogers?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "steve rogers passed",
+      "sam wilson",
+      "shield to"
+    ]
+  },
+  {
+    "id": "q74",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "Which group of misfits in space proved obscure characters could be hits?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "guardians of the galaxy",
+      "cosmic misfits",
+      "lesser-known"
+    ]
+  },
+  {
+    "id": "q75",
+    "category": "factual",
+    "wording": "paraphrase",
+    "question": "What will be the final film of the current saga?",
+    "expected_source": "marvel_cinematic_universe_phases.md",
+    "expected_keywords": [
+      "avengers: secret wars",
+      "december 17, 2027",
+      "december 2027"
     ]
   }
 ]

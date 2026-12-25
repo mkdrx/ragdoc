@@ -78,7 +78,7 @@ web/                   # React + TypeScript + Vite workbench (+ static demo mode
 web/public/            # Sample docs: World War II, tourism in Europe, MCU phases
 eval/                  # Retrieval benchmark, question set and latest results
 scripts/               # record_demo.py: captures responses for the hosted demo
-data/                  # Benchmark notes corpus and the local vector index
+data/                  # Local vector index
 docs/media/            # README screenshots and GIF
 ```
 
@@ -160,12 +160,14 @@ The tests replace Gemini with a fake client whose embeddings are bag-of-words ve
 
 ## Benchmark: does reranking help?
 
-[`eval/benchmark.py`](eval/benchmark.py) runs the 16 questions in [`eval/questions.json`](eval/questions.json) through both strategies and measures where the first relevant chunk lands. It reports Hit@1, Hit@3 and MRR (mean reciprocal rank), plus whether the top chunk came from the right source.
+[`eval/benchmark.py`](eval/benchmark.py) runs the 75 questions in [`eval/questions.json`](eval/questions.json) through both strategies and measures where the first relevant chunk lands. It reports Hit@1, Hit@3 and MRR (mean reciprocal rank), plus whether the top chunk came from the right source.
 
 A chunk counts as relevant when it comes from the question's expected source and contains at least two of its expected keywords.
 
+The questions cover only the three sample docs in this repo (25 per document), so anyone with a Gemini API key can reproduce the run. About half reuse the document's own terms (`direct`) and half avoid them (`paraphrase`), because word overlap is exactly what the reranker rewards.
+
 ```bash
-# First run: index any missing corpus files (notes.md + the 3 sample docs)
+# First run: index any missing corpus files (the 3 sample docs)
 # into a separate benchmark index, so your app's document list stays clean.
 uv run python eval/benchmark.py --index eval/.cache/benchmark_index.json --ingest
 # Later runs: 0 API calls
@@ -177,14 +179,30 @@ It's built to be cheap on the Gemini free tier:
 - Each question needs one query embedding, cached in `eval/.cache/`, so later runs make no API calls.
 - Answer generation is skipped unless you pass `--generate`.
 
-Results are written to [`eval/results.md`](eval/results.md). Latest run (230 chunks across 4 documents, `candidate_k=6`):
+### Results
+
+Latest run: 75 questions, 89 chunks across 3 documents, `candidate_k=6`. Per-question ranks are in [`eval/results.md`](eval/results.md).
 
 | Strategy | Hit@1 | Hit@3 | MRR | Top-1 source accuracy |
 | --- | --- | --- | --- | --- |
-| Vector Only | 0.88 | 1.00 | 0.927 | 1.00 |
-| Hybrid Rerank | 0.81 | 1.00 | 0.896 | 1.00 |
+| Vector Only | 0.87 | 0.97 | 0.920 | 1.00 |
+| Hybrid Rerank | **0.96** | **1.00** | **0.976** | 1.00 |
 
-**What this shows:** on this corpus, the lexical blend does **not** beat plain vector search overall. Both strategies always put a relevant chunk in the top 3 and always pick the right document. Reranking helps when the question uses the document's exact terms: q6 ("Article 231 of the Treaty of Versailles") moves from rank 2 to rank 1. It hurts when the question paraphrases the text: q1 and q3 ask about the RAG notes in different words from the notes themselves and drop from rank 1 to rank 2. With only 16 questions these numbers are directional, and I haven't tuned the 75/25 weights to the question set, since that would overfit. A cross-encoder reranker, which scores meaning instead of word overlap, is the natural next comparison.
+Split by question wording, with how many questions reranking moved up or down:
+
+| Wording | Questions | Vector Hit@1 | Rerank Hit@1 | Moved up | Moved down |
+| --- | --- | --- | --- | --- | --- |
+| Direct | 38 | 0.89 | 0.97 | 3 | 0 |
+| Paraphrase | 37 | 0.84 | 0.95 | 6 | 2 |
+
+**Reranking looks better on this corpus, but the evidence isn't conclusive.** It moved the first relevant chunk up for 9 questions, down for 2, and left 64 unchanged (two-sided sign test, p ≈ 0.07).
+
+- **Where it helps:** exact terms from the document. q6 ("Article 231 of the Treaty of Versailles") moves from rank 2 to rank 1.
+- **Where it hurts:** both drops (q51 and q70) are paraphrased questions, where word overlap can favor the wrong chunk.
+- **What could bias it:** relevance is judged by keyword matching. After the first 75-question run I corrected three questions: two were too vague, and one had keywords that rejected a correct answer. Before those fixes the split was 9 up and 5 down (p ≈ 0.42). An earlier 16-question version on a different corpus slightly favored plain vector search.
+- **Not tuned:** the 75/25 weights were not adjusted to fit these questions, since that would overfit.
+
+A cross-encoder reranker, which scores meaning instead of word overlap, is the natural next comparison.
 
 ## Hosted demo (no backend)
 
@@ -216,5 +234,5 @@ These are honest constraints of a portfolio-scale project:
 - The vector index is a single JSON file, rewritten on each ingest. It is not built for concurrent writers or large corpora.
 - Rate limiting is in-memory and per process.
 - The reranker is lexical, so it helps with exact-term queries and can hurt paraphrased ones (see the benchmark above).
-- The benchmark has 16 questions, enough to show direction but not statistical significance.
+- The benchmark has 75 questions over three short documents, and the difference between strategies is not statistically significant. Relevance is judged by keyword matching, not by human labels.
 - On the Gemini free tier, large documents ingest slowly: embedding is limited to 100 requests per minute, and ingestion waits out the limit instead of failing.
